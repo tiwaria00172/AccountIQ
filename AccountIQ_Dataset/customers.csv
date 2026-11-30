@@ -1,0 +1,151 @@
+﻿id,company_name,industry,location,company_size,employee_count,annual_it_budget,customer_segment,assigned_rep_id,assigned_division_id,total_historical_spend,last_purchase_date,purchase_count,relationship_status,credit_rating,created_at
+CUST-1001,Metropolis Global Infotech,IT Services,Pune,SMB,85,6180000.0,Standard Tier 3,rep_uc_01,div_unif_comm,8730000.0,2026-11-18,4,Active,AAA,2026-02-28 16:10:31.942818
+CUST-1002,Reliance Healthcare Systems,IT Services,Hyderabad,Enterprise,2518,41020000.0,Strategic Tier 1,rep_ss_02,div_soft_serv,29605000.0,2026-09-20,17,Expanding,AAA,2025-12-22 16:10:31.944378
+CUST-1003,Pinnacle Capital Advisors,Retail,Pune,SMB,136,3010000.0,Standard Tier 3,rep_cdc_01,div_cloud_dc,6573000.0,2026-11-11,5,Active,AA,2025-09-06 16:10:31.944378
+CUST-1004,Paramount Solutions Pvt Ltd,Telecommunications,Bengaluru,Large Enterprise,9201,102610000.0,Strategic Tier 1,rep_cs_02,div_cyber_sec,25284500.0,2026-11-11,22,Active,A,2026-04-18 16:10:31.944378
+CUST-1005,Synergy Healthcare Systems,Manufacturing,Bengaluru,Enterprise,1213,49010000.0,Strategic Tier 1,rep_cdc_02,div_cloud_dc,34551500.0,2026-08-31,18,Active,AA,2025-09-03 16:10:31.944854
+CUST-1006,Pinnacle Systems Limited,Healthcare,Hyderabad,SMB,147,3850000.0,Standard Tier 3,rep_uc_01,div_unif_comm,5740000.0,2026-04-28,4,Expanding,A,2026-04-07 16:10:31.944854
+CUST-1007,Tata Solutions Pvt Ltd,Retail,Ahmedabad,Mid-Market,416,23520000.0,Growth Tier 2,rep_ss_02,div_soft_serv,14090000.0,2026-11-08,11,Active,AA,2025-02-19 16:10:31.944854
+CUST-1008,Indus Engineering Corp,Healthcare,Hyderabad,Enterprise,1876,67350000.0,Strategic Tier 1,rep_cdc_02,div_cloud_dc,9640000.0,2026-09-14,10,Active,BBB,2026-01-13 16:10:31.945283
+CUST-1009,Sovereign Software Solutions,Banking and Financial Services,Mumbai,Enterprise,1426,61370000.0,Strategic Tier 1,rep_uc_02,div_unif_comm,23775000.0,2026-10-27,16,Active,AA,2025-02-09 16:10:31.945283
+CUST-1010,Sovereign Engineering Corp,IT Services,Bengaluru,Mid-Market,749,20760000.0,Growth Tier 2,rep_uc_02,div_unif_comm,11965000.0,2026-10-08,8,Active,AA,2025-02-24 16:10:31.945283
+CUST-1011,TechNova Engineering Corp,Healthcare,Bengaluru,Enterprise,2022,72080000.0,Strategic Tier 1,rep_ss_01,div_soft_serv,15820000.0,2026-10-14,10,Active,A,2026-06-03 16:10:31.945283
+CUST-1012,AlphaCore Logistics Ltd,Telecommunications,Mumbai,SMB,142,6890000.0,Standard Tier 3,rep_cs_01,div_cyber_sec,7745000.0,2026-10-19,4,Active,A,2026-03-15 16:10:31.945283
+CUST-1013,Zenith Software Solutions,Banking and Financial Services,Delhi NCR,SMB,171,7230000.0,Standard Tier 3,rep_ni_02,div_net_infra,5280000.0,2026-10-03,3,Active,AA,2025-10-30 16:10:31.946045
+CUST-1014,vertex financial services (India),Manufacturing,Ahmedabad,Large Enterprise,13647,149750000.0,Strategic Tier 1,rep_ss_02,div_soft_serv,29875000.0,2026-06-01,20,Active,AAA,2025-06-22 16:10:31.946045
+CUST-1015,TechNova Healthcare Systems,Education,Mumbai,SMB,65,3640000.0,Standard Tier 3,rep_ec_02,div_ent_comp,5970000.0,2026-04-30,6,Active,AAA,2025-01-22 16:10:31.946045
+CUST-1016,Reliance Digital Labs,Telecommunications,Hyderabad,Enterprise,2467,39520000.0,Strategic Tier 1,rep_ec_02,div_ent_comp,24873000.0,2026-09-30,17,Active,AA,2026-04-09 16:10:31.946045
+CUST-1017,Synergy Global Infotech,IT Services,Ahmedabad,Enterprise,1247,42430000.0,Strategic Tier 1,rep_ni_02,div_net_infra,18345000.0,2026-09-08,18,Active,AAA,2025-02-15 16:10:31.946045
+CUST-1018,Tata Systems Limited,Telecommunications,Bengaluru,SMB,188,6680000.0,Standard Tier 3,rep_ec_01,div_ent_comp,6155000.0,2026-05-29,5,Active,AA,2025-10-28 16:10:31.946691
+CUST-1019,Sterling Consulting Group,IT Services,Delhi NCR,Mid-Market,599,12510000.0,Growth Tier 2,rep_cdc_02,div_cloud_dc,8540000.0,2026-09-22,8,Active,BBB,2025-01-21 16:10:31.946691
+CUST-1020,Indus Financial Services,Manufacturing,Hyderabad,Large Enterprise,12489,207720000.0,Strategic Tier 1,rep_ec_02,div_ent_comp,45890000.0,2026-11-05,25,Active,AA,2025-01-05 16:10:31.946691
+CUST-1021,Vertex Industries Ltd,IT Services,Bengaluru,Enterprise,1080,59750000.0,Strategic Tier 1,rep_uc_01,div_unif_comm,10927000.0,2026-03-23,11,Active,BBB,2025-09-24 16:10:31.946691
+CUST-1022,Quantum Solutions Pvt Ltd,Banking and Financial Services,Ahmedabad,Mid-Market,778,16890000.0,Growth Tier 2,rep_cs_01,div_cyber_sec,12000000.0,2026-05-20,7,Expanding,AA,2025-09-05 16:10:31.947201
+CUST-1023,Crestview Digital Labs,Manufacturing,Kolkata,Mid-Market,274,8160000.0,Growth Tier 2,rep_ss_01,div_soft_serv,12225000.0,2026-07-30,9,Active,AAA,2025-09-05 16:10:31.947201
+CUST-1024,Indus Networks,Banking and Financial Services,Hyderabad,Mid-Market,361,15450000.0,Growth Tier 2,rep_ss_02,div_soft_serv,9250000.0,2026-10-27,8,Expanding,BBB,2026-05-26 16:10:31.947201
+CUST-1025,Synergy Enterprises,Banking and Financial Services,Delhi NCR,Mid-Market,309,20620000.0,Growth Tier 2,rep_ni_02,div_net_infra,14180000.0,2026-06-21,9,Active,AAA,2025-06-17 16:10:31.947201
+CUST-1026,Reliance Engineering Corp,Telecommunications,Pune,Large Enterprise,3832,104770000.0,Strategic Tier 1,rep_cdc_02,div_cloud_dc,28119000.0,2026-09-20,21,Active,AA,2026-01-21 16:10:31.947201
+CUST-1027,metropolis engineering corp (India),Healthcare,Kolkata,Mid-Market,637,17540000.0,Growth Tier 2,rep_ec_01,div_ent_comp,17855000.0,2026-09-09,8,At Risk,AA,2026-01-02 16:10:31.947782
+CUST-1028,OmniSys Solutions Pvt Ltd,Retail,Delhi NCR,Mid-Market,242,13240000.0,Growth Tier 2,rep_ec_02,div_ent_comp,6290000.0,2026-10-15,6,Active,AAA,2026-02-18 16:10:31.947782
+CUST-1029,BlueStar Capital Advisors,Healthcare,Hyderabad,Enterprise,1525,74070000.0,Strategic Tier 1,rep_ec_01,div_ent_comp,20645000.0,2026-10-20,15,Expanding,AA,2025-04-08 16:10:31.947782
+CUST-1030,Paramount Healthcare Systems,Manufacturing,Delhi NCR,Enterprise,1242,49130000.0,Strategic Tier 1,rep_ec_02,div_ent_comp,20200000.0,2026-11-23,17,Active,A,2025-02-17 16:10:31.947782
+CUST-1031,BlueStar Enterprises,Education,Hyderabad,SMB,99,4490000.0,Standard Tier 3,rep_cs_01,div_cyber_sec,6290000.0,2025-10-14,4,Dormant,AAA,2024-12-29 16:10:31.947782
+CUST-1032,Crestview Logistics Ltd,IT Services,Bengaluru,Enterprise,1869,38930000.0,Strategic Tier 1,rep_cs_01,div_cyber_sec,13150000.0,2026-09-06,10,Active,AA,2025-07-17 16:10:31.947782
+CUST-1033,Vanguard Global Infotech,Government,Hyderabad,Mid-Market,646,8030000.0,Growth Tier 2,rep_ss_01,div_soft_serv,18460000.0,2026-11-16,10,Active,AAA,2025-06-30 16:10:31.947782
+CUST-1034,AlphaCore Logistics Ltd #34,Banking and Financial Services,Pune,Mid-Market,618,13550000.0,Growth Tier 2,rep_uc_02,div_unif_comm,9155000.0,2026-11-07,8,Active,AAA,2025-05-11 16:10:31.947782
+CUST-1035,Synergy Industries Ltd,Manufacturing,Ahmedabad,Mid-Market,200,13170000.0,Growth Tier 2,rep_ni_02,div_net_infra,9842000.0,2026-08-08,9,Expanding,AA,2025-07-09 16:10:31.947782
+CUST-1036,Prism Biotech Corp,Telecommunications,Hyderabad,Mid-Market,373,19200000.0,Growth Tier 2,rep_cs_02,div_cyber_sec,8796000.0,2026-05-28,7,Active,BBB,2025-10-06 16:10:31.947782
+CUST-1037,Synergy Enterprises #37,Education,Hyderabad,SMB,61,3720000.0,Standard Tier 3,rep_cdc_01,div_cloud_dc,4645000.0,2026-09-03,4,Active,A,2025-11-16 16:10:31.948745
+CUST-1038,Pinnacle Consulting Group,Telecommunications,Ahmedabad,SMB,51,6960000.0,Standard Tier 3,rep_ec_02,div_ent_comp,6033000.0,2026-06-13,5,Active,A,2024-12-20 16:10:31.948745
+CUST-1039,Prism Solutions Pvt Ltd,Education,Bengaluru,Mid-Market,675,19350000.0,Growth Tier 2,rep_ss_02,div_soft_serv,7323000.0,2026-11-09,7,Dormant,A,2025-01-03 16:10:31.948745
+CUST-1040,Vanguard Biotech Corp,Healthcare,Kolkata,Mid-Market,453,22280000.0,Growth Tier 2,rep_cs_02,div_cyber_sec,8880000.0,2026-08-14,9,Expanding,AAA,2026-03-16 16:10:31.948745
+CUST-1041,Pinnacle Enterprises,Education,Pune,Mid-Market,753,9370000.0,Growth Tier 2,rep_ni_01,div_net_infra,9180000.0,2026-09-10,8,Active,AAA,2025-10-27 16:10:31.949258
+CUST-1042,Zenith Capital Advisors,Government,Chennai,Mid-Market,625,9060000.0,Growth Tier 2,rep_cdc_02,div_cloud_dc,7810000.0,2026-05-04,9,At Risk,AA,2026-05-14 16:10:31.949258
+CUST-1043,sterling consulting group #43 (India),Telecommunications,Mumbai,Large Enterprise,7892,210560000.0,Strategic Tier 1,rep_cdc_01,div_cloud_dc,14450000.0,2026-10-13,14,Active,AAA,2025-01-22 16:10:31.949258
+CUST-1044,TechNova Consulting Group,Retail,Ahmedabad,Enterprise,2714,75980000.0,Strategic Tier 1,rep_ss_01,div_soft_serv,12010000.0,2026-10-18,12,At Risk,AA,2026-05-07 16:10:31.949258
+CUST-1045,Zenith Capital Advisors #45,Healthcare,Kolkata,SMB,116,4400000.0,Standard Tier 3,rep_ni_02,div_net_infra,8660000.0,2026-09-24,6,Active,A,2025-05-11 16:10:31.949918
+CUST-1046,Maxima Capital Advisors,Manufacturing,Bengaluru,Mid-Market,752,8890000.0,Growth Tier 2,rep_cs_01,div_cyber_sec,14885000.0,2026-09-13,12,Expanding,A,2026-04-23 16:10:31.949918
+CUST-1047,Equinox Technologies,Education,Hyderabad,Enterprise,1424,41930000.0,Strategic Tier 1,rep_cdc_01,div_cloud_dc,16714000.0,2026-11-16,12,Active,AAA,2025-09-14 16:10:31.951039
+CUST-1048,Equinox Networks,Healthcare,Bengaluru,Enterprise,1470,78240000.0,Strategic Tier 1,rep_ec_01,div_ent_comp,24650000.0,2026-08-18,11,At Risk,AA,2025-05-15 16:10:31.951039
+CUST-1049,Crestview Financial Services,Banking and Financial Services,Hyderabad,SMB,127,6750000.0,Standard Tier 3,rep_ss_01,div_soft_serv,3150000.0,2026-09-22,4,Expanding,AA,2026-04-22 16:10:31.951039
+CUST-1050,BlueStar Capital Advisors #50,Retail,Bengaluru,Mid-Market,549,8220000.0,Growth Tier 2,rep_cdc_02,div_cloud_dc,5863000.0,2026-08-01,6,Active,BBB,2025-02-18 16:10:31.951039
+CUST-1051,Pinnacle Digital Labs,Government,Delhi NCR,Enterprise,1906,60800000.0,Strategic Tier 1,rep_ss_02,div_soft_serv,11905000.0,2026-11-03,11,Active,A,2025-09-02 16:10:31.951039
+CUST-1052,InfoSpectra Healthcare Systems,Banking and Financial Services,Pune,Enterprise,1798,67520000.0,Strategic Tier 1,rep_ss_02,div_soft_serv,17182000.0,2026-07-05,10,Active,AA,2025-07-06 16:10:31.951632
+CUST-1053,Kalyani Software Solutions,Education,Chennai,Enterprise,2194,43980000.0,Strategic Tier 1,rep_ss_02,div_soft_serv,12855000.0,2026-10-28,13,Active,AA,2025-11-20 16:10:31.951632
+CUST-1054,Zenith Healthcare Systems,Government,Kolkata,Mid-Market,446,19740000.0,Growth Tier 2,rep_uc_02,div_unif_comm,14353500.0,2026-10-03,11,Active,AAA,2025-08-06 16:10:31.951632
+CUST-1055,Tata Consulting Group,Education,Pune,Mid-Market,577,16050000.0,Growth Tier 2,rep_ss_02,div_soft_serv,11675000.0,2026-08-21,8,Active,A,2025-06-30 16:10:31.951632
+CUST-1056,BlueStar Biotech Corp,Manufacturing,Pune,Mid-Market,323,20260000.0,Growth Tier 2,rep_cs_01,div_cyber_sec,7320000.0,2026-08-23,7,Expanding,BBB,2025-11-26 16:10:31.951632
+CUST-1057,Reliance Financial Services,Telecommunications,Pune,Enterprise,2948,59840000.0,Strategic Tier 1,rep_ec_01,div_ent_comp,21971000.0,2026-11-16,12,Active,AA,2025-07-29 16:10:31.951632
+CUST-1058,TechNova Digital Labs,Manufacturing,Mumbai,Large Enterprise,12066,136740000.0,Strategic Tier 1,rep_ni_02,div_net_infra,29535000.0,2026-09-02,18,Active,AAA,2025-08-16 16:10:31.951632
+CUST-1059,Nexus Software Solutions,Telecommunications,Chennai,SMB,63,3760000.0,Standard Tier 3,rep_cdc_01,div_cloud_dc,6575000.0,2026-01-22,6,Expanding,AA,2026-03-20 16:10:31.952451
+CUST-1060,Quantum Solutions Pvt Ltd #60,Healthcare,Delhi NCR,Enterprise,2044,34260000.0,Strategic Tier 1,rep_ni_01,div_net_infra,24675000.0,2026-10-01,18,Active,AA,2025-10-15 16:10:31.952451
+CUST-1061,Equinox Consulting Group,Telecommunications,Kolkata,Mid-Market,639,13190000.0,Growth Tier 2,rep_ss_01,div_soft_serv,10430000.0,2026-10-23,10,Expanding,A,2025-11-03 16:10:31.952451
+CUST-1062,metropolis financial services (India),Manufacturing,Bengaluru,SMB,94,5260000.0,Standard Tier 3,rep_ni_01,div_net_infra,15693000.0,2026-10-08,6,Active,AA,2025-02-07 16:10:31.952451
+CUST-1063,CyberShield Solutions Pvt Ltd,Education,Pune,Enterprise,2659,33560000.0,Strategic Tier 1,rep_ni_02,div_net_infra,16395000.0,2026-11-17,11,Expanding,AA,2025-11-13 16:10:31.952451
+CUST-1064,Vanguard Global Infotech #64,Education,Delhi NCR,Large Enterprise,5330,101430000.0,Strategic Tier 1,rep_ni_02,div_net_infra,29356500.0,2026-11-09,22,Active,A,2025-08-12 16:10:31.952451
+CUST-1065,Prism Global Infotech,Telecommunications,Pune,Mid-Market,478,16510000.0,Growth Tier 2,rep_cdc_02,div_cloud_dc,6435000.0,2025-11-30,7,Active,AAA,2025-03-18 16:10:31.953312
+CUST-1066,Aegis Logistics Ltd,Manufacturing,Mumbai,SMB,197,5440000.0,Standard Tier 3,rep_ec_02,div_ent_comp,9180000.0,2026-07-27,6,Active,A,2025-12-06 16:10:31.953312
+CUST-1067,Nexus Biotech Corp,Manufacturing,Delhi NCR,Large Enterprise,10141,191570000.0,Strategic Tier 1,rep_cdc_01,div_cloud_dc,26820000.0,2026-06-21,17,Active,AA,2025-07-10 16:10:31.953312
+CUST-1068,Synergy Global Infotech #68,Healthcare,Chennai,Mid-Market,707,12900000.0,Growth Tier 2,rep_cdc_01,div_cloud_dc,10115000.0,2026-11-12,9,Active,AA,2025-07-07 16:10:31.953312
+CUST-1069,Bharat Consulting Group,IT Services,Kolkata,Mid-Market,392,16810000.0,Growth Tier 2,rep_ss_02,div_soft_serv,8637000.0,2026-07-25,10,Expanding,A,2025-11-07 16:10:31.953312
+CUST-1070,Maxima Digital Labs,Manufacturing,Kolkata,Enterprise,2785,36070000.0,Strategic Tier 1,rep_uc_01,div_unif_comm,12880000.0,2026-10-25,10,Expanding,AA,2026-05-20 16:10:31.953312
+CUST-1071,OmniSys Capital Advisors,Banking and Financial Services,Hyderabad,Large Enterprise,4858,163830000.0,Strategic Tier 1,rep_ec_01,div_ent_comp,13490000.0,2026-08-08,14,Active,A,2024-12-29 16:10:31.953312
+CUST-1072,Pinnacle Engineering Corp,Government,Kolkata,Large Enterprise,6993,163090000.0,Strategic Tier 1,rep_ni_02,div_net_infra,26572000.0,2026-11-17,23,Active,AA,2026-01-15 16:10:31.953970
+CUST-1073,Sterling Systems Limited,Manufacturing,Ahmedabad,Mid-Market,719,12540000.0,Growth Tier 2,rep_ec_02,div_ent_comp,11280000.0,2026-05-07,6,Expanding,A,2025-01-18 16:10:31.953970
+CUST-1074,Sterling Digital Labs,Telecommunications,Kolkata,Mid-Market,765,20970000.0,Growth Tier 2,rep_cdc_02,div_cloud_dc,15689500.0,2026-07-21,11,At Risk,A,2025-10-02 16:10:31.953970
+CUST-1075,Quantum Consulting Group,Education,Ahmedabad,SMB,171,6030000.0,Standard Tier 3,rep_cdc_02,div_cloud_dc,5175000.0,2026-01-30,3,Dormant,A,2025-12-30 16:10:31.953970
+CUST-1076,Nexus Solutions Pvt Ltd,Healthcare,Chennai,Enterprise,2603,34990000.0,Strategic Tier 1,rep_cdc_01,div_cloud_dc,22350000.0,2026-08-20,17,Expanding,AA,2025-12-27 16:10:31.953970
+CUST-1077,Zenith Software Solutions #77,Manufacturing,Chennai,Mid-Market,607,19050000.0,Growth Tier 2,rep_cs_02,div_cyber_sec,18065000.0,2026-11-21,12,Dormant,AA,2025-01-20 16:10:31.953970
+CUST-1078,Sterling Solutions Pvt Ltd,Banking and Financial Services,Hyderabad,Mid-Market,494,24960000.0,Growth Tier 2,rep_uc_01,div_unif_comm,11650000.0,2026-09-06,7,Active,AAA,2026-02-21 16:10:31.953970
+CUST-1079,Prism Industries Ltd,Manufacturing,Mumbai,SMB,64,3970000.0,Standard Tier 3,rep_cs_02,div_cyber_sec,8160000.0,2026-03-03,4,Active,AA,2025-12-01 16:10:31.954613
+CUST-1080,Kalyani Industries Ltd,Banking and Financial Services,Ahmedabad,Mid-Market,446,16460000.0,Growth Tier 2,rep_ss_01,div_soft_serv,16630000.0,2026-05-04,10,Active,AA,2025-02-18 16:10:31.954613
+CUST-1081,Maxima Technologies,Telecommunications,Pune,Mid-Market,361,9260000.0,Growth Tier 2,rep_cs_02,div_cyber_sec,9650000.0,2026-10-27,7,Expanding,AA,2025-09-20 16:10:31.954613
+CUST-1082,Prism Enterprises,Education,Ahmedabad,Enterprise,1236,41860000.0,Strategic Tier 1,rep_ss_02,div_soft_serv,11795000.0,2026-05-05,12,Active,BBB,2025-08-05 16:10:31.954613
+CUST-1083,TechNova Consulting Group #83,Manufacturing,Mumbai,Mid-Market,250,23480000.0,Growth Tier 2,rep_uc_02,div_unif_comm,6040000.0,2026-07-17,6,Expanding,BBB,2025-10-11 16:10:31.954613
+CUST-1084,AlphaCore Networks,Education,Hyderabad,Mid-Market,340,18680000.0,Growth Tier 2,rep_uc_01,div_unif_comm,7857500.0,2026-08-17,7,Active,AA,2025-05-26 16:10:31.954613
+CUST-1085,Aegis Digital Labs,Banking and Financial Services,Pune,Mid-Market,625,10990000.0,Growth Tier 2,rep_ni_02,div_net_infra,8475000.0,2026-04-10,7,Active,BBB,2025-12-17 16:10:31.954613
+CUST-1086,Maxima Software Solutions,Manufacturing,Chennai,Enterprise,2718,78140000.0,Strategic Tier 1,rep_ni_01,div_net_infra,19920000.0,2026-07-14,11,At Risk,A,2025-04-23 16:10:31.955265
+CUST-1087,Sterling Networks,Banking and Financial Services,Ahmedabad,SMB,187,3120000.0,Standard Tier 3,rep_cs_02,div_cyber_sec,7760000.0,2026-11-24,6,Active,A,2025-05-19 16:10:31.955265
+CUST-1088,Bharat Healthcare Systems,Telecommunications,Mumbai,Mid-Market,774,13580000.0,Growth Tier 2,rep_ss_01,div_soft_serv,8840000.0,2026-08-07,10,Expanding,AA,2025-02-13 16:10:31.955265
+CUST-1089,Vertex Enterprises,Government,Bengaluru,SMB,59,4020000.0,Standard Tier 3,rep_cdc_01,div_cloud_dc,7533000.0,2026-08-11,8,Active,A,2026-01-16 16:10:31.955265
+CUST-1090,Crestview Biotech Corp,Retail,Ahmedabad,Mid-Market,358,23050000.0,Growth Tier 2,rep_uc_01,div_unif_comm,11995000.0,2026-10-06,9,Expanding,AA,2025-08-21 16:10:31.955265
+CUST-1091,Apex Networks,Education,Kolkata,Mid-Market,441,22540000.0,Growth Tier 2,rep_ec_02,div_ent_comp,8337000.0,2026-10-13,6,Active,BBB,2025-06-01 16:10:31.955265
+CUST-1092,Apex Consulting Group,Manufacturing,Hyderabad,Large Enterprise,10450,104670000.0,Strategic Tier 1,rep_ni_01,div_net_infra,31900000.0,2026-10-25,22,Active,AA,2026-01-26 16:10:31.955914
+CUST-1093,Paramount Financial Services,Banking and Financial Services,Hyderabad,Mid-Market,438,13590000.0,Growth Tier 2,rep_ni_01,div_net_infra,10210000.0,2026-06-23,7,Active,BBB,2026-01-21 16:10:31.956492
+CUST-1094,OmniSys Engineering Corp,Healthcare,Bengaluru,Mid-Market,226,10240000.0,Growth Tier 2,rep_cs_01,div_cyber_sec,6570000.0,2026-11-09,6,Active,AAA,2025-09-05 16:10:31.956492
+CUST-1095,Apex Digital Labs,Government,Bengaluru,Enterprise,2750,52410000.0,Strategic Tier 1,rep_cs_01,div_cyber_sec,10764000.0,2026-07-23,11,Active,AAA,2026-04-20 16:10:31.957531
+CUST-1096,Aegis Enterprises,Telecommunications,Mumbai,SMB,172,6740000.0,Standard Tier 3,rep_cdc_01,div_cloud_dc,4610000.0,2026-03-05,4,Active,BBB,2026-03-20 16:10:31.957531
+CUST-1097,Starlight Systems Limited,Retail,Delhi NCR,SMB,120,5620000.0,Standard Tier 3,rep_ss_02,div_soft_serv,3525000.0,2026-02-24,3,Active,AA,2025-08-06 16:10:31.957531
+CUST-1098,Prism Capital Advisors,Banking and Financial Services,Bengaluru,Enterprise,1680,51500000.0,Strategic Tier 1,rep_ni_02,div_net_infra,17443000.0,2026-10-13,13,Active,AA,2025-04-04 16:10:31.958609
+CUST-1099,Aegis Global Infotech,Retail,Ahmedabad,Mid-Market,461,14360000.0,Growth Tier 2,rep_ni_02,div_net_infra,13270000.0,2026-11-25,7,Active,A,2026-02-28 16:10:31.958609
+CUST-1100,Vanguard Global Infotech #100,Retail,Delhi NCR,Mid-Market,800,24260000.0,Growth Tier 2,rep_ss_02,div_soft_serv,6211000.0,2026-07-28,7,Expanding,AA,2025-03-27 16:10:31.958609
+CUST-1101,Sterling Solutions Pvt Ltd #101,Manufacturing,Pune,Mid-Market,791,16630000.0,Growth Tier 2,rep_ni_02,div_net_infra,13185000.0,2026-08-16,11,Active,AAA,2025-05-23 16:10:31.958609
+CUST-1102,Bharat Engineering Corp,Education,Ahmedabad,Enterprise,907,60450000.0,Strategic Tier 1,rep_uc_02,div_unif_comm,24005000.0,2026-11-10,17,Active,AAA,2025-07-22 16:10:31.958609
+CUST-1103,Vertex Logistics Ltd,Retail,Mumbai,SMB,86,5330000.0,Standard Tier 3,rep_cdc_01,div_cloud_dc,7195000.0,2026-05-11,5,Active,AA,2026-05-03 16:10:31.958609
+CUST-1104,Zenith Financial Services,Government,Ahmedabad,Mid-Market,361,14290000.0,Growth Tier 2,rep_uc_02,div_unif_comm,12315000.0,2026-10-10,11,Expanding,AA,2026-03-09 16:10:31.958609
+CUST-1105,Starlight Solutions Pvt Ltd,Healthcare,Delhi NCR,Enterprise,1003,63700000.0,Strategic Tier 1,rep_cs_02,div_cyber_sec,19265000.0,2026-06-17,11,Expanding,AA,2025-03-08 16:10:31.958609
+CUST-1106,Vanguard Engineering Corp,Education,Bengaluru,Mid-Market,313,12820000.0,Growth Tier 2,rep_uc_02,div_unif_comm,6086000.0,2026-10-03,7,Active,AA,2025-10-21 16:10:31.959649
+CUST-1107,Crestview Solutions Pvt Ltd,IT Services,Hyderabad,Mid-Market,416,21040000.0,Growth Tier 2,rep_cs_02,div_cyber_sec,22720000.0,2026-11-17,12,Active,AAA,2025-03-20 16:10:31.959649
+CUST-1108,Kalyani Digital Labs,Government,Hyderabad,Mid-Market,562,9230000.0,Growth Tier 2,rep_uc_01,div_unif_comm,11795000.0,2026-09-17,7,Active,AA,2026-03-16 16:10:31.959649
+CUST-1109,Sterling Logistics Ltd,Government,Ahmedabad,Enterprise,2510,44480000.0,Strategic Tier 1,rep_cdc_01,div_cloud_dc,13005000.0,2026-05-09,10,Dormant,AAA,2025-02-17 16:10:31.959649
+CUST-1110,Horizon Networks,Banking and Financial Services,Ahmedabad,Enterprise,1796,51780000.0,Strategic Tier 1,rep_cdc_01,div_cloud_dc,16250000.0,2026-10-26,11,Active,AA,2025-06-21 16:10:31.959649
+CUST-1111,Tata Logistics Ltd,Healthcare,Bengaluru,Mid-Market,316,17020000.0,Growth Tier 2,rep_ni_02,div_net_infra,14434000.0,2026-04-26,12,Active,BBB,2026-01-03 16:10:31.959649
+CUST-1112,Tata Global Infotech,Healthcare,Pune,SMB,89,6300000.0,Standard Tier 3,rep_uc_01,div_unif_comm,3680000.0,2025-12-12,4,Active,A,2025-01-14 16:10:31.959649
+CUST-1113,Prism Biotech Corp #113,Retail,Chennai,SMB,67,4840000.0,Standard Tier 3,rep_uc_02,div_unif_comm,2712500.0,2026-11-23,3,Expanding,AA,2025-06-08 16:10:31.959649
+CUST-1114,Sovereign Systems Limited,Manufacturing,Kolkata,Mid-Market,258,14270000.0,Growth Tier 2,rep_cs_01,div_cyber_sec,16590000.0,2026-04-24,9,Expanding,BBB,2026-03-03 16:10:31.959649
+CUST-1115,AlphaCore Consulting Group,Telecommunications,Mumbai,Mid-Market,785,19080000.0,Growth Tier 2,rep_cs_02,div_cyber_sec,11774000.0,2026-11-07,10,Active,BBB,2025-02-27 16:10:31.959649
+CUST-1116,Bharat Logistics Ltd,Banking and Financial Services,Delhi NCR,SMB,162,7450000.0,Standard Tier 3,rep_ss_01,div_soft_serv,10865000.0,2026-11-01,7,Active,BBB,2025-05-03 16:10:31.959649
+CUST-1117,Vanguard Logistics Ltd,IT Services,Chennai,SMB,74,5290000.0,Standard Tier 3,rep_cdc_02,div_cloud_dc,7400000.0,2026-09-22,5,Active,A,2026-01-01 16:10:31.960653
+CUST-1118,InfoSpectra Systems Limited,Healthcare,Chennai,Mid-Market,601,10190000.0,Growth Tier 2,rep_uc_01,div_unif_comm,11790000.0,2026-08-26,11,Active,AA,2025-07-02 16:10:31.960653
+CUST-1119,Horizon Digital Labs,Banking and Financial Services,Ahmedabad,Mid-Market,218,14160000.0,Growth Tier 2,rep_ni_01,div_net_infra,16295000.0,2026-11-18,12,Active,A,2025-11-19 16:10:31.960653
+CUST-1120,Tata Digital Labs,Healthcare,Bengaluru,Mid-Market,303,16630000.0,Growth Tier 2,rep_ss_01,div_soft_serv,20740000.0,2026-11-18,12,Expanding,A,2026-01-20 16:10:31.960653
+CUST-1121,AlphaCore Consulting Group #121,Healthcare,Delhi NCR,SMB,92,6110000.0,Standard Tier 3,rep_ec_02,div_ent_comp,9990000.0,2026-11-15,7,Active,A,2025-03-06 16:10:31.960653
+CUST-1122,AlphaCore Enterprises,Telecommunications,Hyderabad,Mid-Market,516,24420000.0,Growth Tier 2,rep_cdc_01,div_cloud_dc,18735000.0,2026-11-10,12,Active,BBB,2025-03-09 16:10:31.960653
+CUST-1123,Prism Enterprises #123,Government,Ahmedabad,Large Enterprise,6271,218200000.0,Strategic Tier 1,rep_ni_02,div_net_infra,21547000.0,2026-10-22,14,Active,AA,2025-05-19 16:10:31.960653
+CUST-1124,OmniSys Global Infotech,Banking and Financial Services,Pune,SMB,91,3860000.0,Standard Tier 3,rep_ss_01,div_soft_serv,2015000.0,2026-10-03,3,Expanding,AAA,2025-10-19 16:10:31.960653
+CUST-1125,Horizon Biotech Corp,Retail,Mumbai,Mid-Market,605,16530000.0,Growth Tier 2,rep_ni_02,div_net_infra,8450000.0,2025-09-08,7,Dormant,AA,2026-05-06 16:10:31.960653
+CUST-1126,InfoSpectra Global Infotech,Retail,Delhi NCR,SMB,123,7090000.0,Standard Tier 3,rep_cdc_01,div_cloud_dc,10023000.0,2026-09-04,8,Expanding,AA,2026-05-29 16:10:31.960653
+CUST-1127,Starlight Systems Limited #127,IT Services,Pune,SMB,88,5240000.0,Standard Tier 3,rep_uc_02,div_unif_comm,6480000.0,2026-08-30,7,Active,AAA,2025-07-30 16:10:31.960653
+CUST-1128,Bharat Solutions Pvt Ltd,Education,Ahmedabad,Mid-Market,668,9070000.0,Growth Tier 2,rep_cdc_01,div_cloud_dc,8890000.0,2026-09-11,6,Expanding,AA,2026-01-07 16:10:31.961648
+CUST-1129,CyberShield Capital Advisors,IT Services,Chennai,SMB,156,3440000.0,Standard Tier 3,rep_uc_01,div_unif_comm,14630000.0,2026-11-10,8,Active,AA,2024-12-12 16:10:31.961648
+CUST-1130,OmniSys Technologies,Government,Kolkata,SMB,149,7410000.0,Standard Tier 3,rep_cs_01,div_cyber_sec,17985000.0,2026-10-11,8,Active,AAA,2025-09-30 16:10:31.961648
+CUST-1131,Aegis Global Infotech #131,Retail,Delhi NCR,SMB,189,4190000.0,Standard Tier 3,rep_uc_01,div_unif_comm,8602000.0,2026-10-02,8,Expanding,AA,2025-01-29 16:10:31.961648
+CUST-1132,Metropolis Industries Ltd,Healthcare,Bengaluru,Enterprise,2674,31850000.0,Strategic Tier 1,rep_ni_01,div_net_infra,17075000.0,2026-11-20,15,Expanding,A,2025-07-15 16:10:31.961648
+CUST-1133,Vertex Enterprises #133,Government,Kolkata,Mid-Market,395,12860000.0,Growth Tier 2,rep_ec_02,div_ent_comp,10205000.0,2026-08-23,7,Active,A,2025-03-13 16:10:31.961648
+CUST-1134,Starlight Consulting Group,Telecommunications,Ahmedabad,Mid-Market,391,16440000.0,Growth Tier 2,rep_cdc_02,div_cloud_dc,11025000.0,2026-11-12,6,At Risk,AA,2026-03-11 16:10:31.961648
+CUST-1135,Aegis Capital Advisors,Banking and Financial Services,Ahmedabad,Mid-Market,384,17270000.0,Growth Tier 2,rep_cs_01,div_cyber_sec,14550000.0,2026-11-20,11,Active,AA,2025-07-25 16:10:31.961648
+CUST-1136,Prism Capital Advisors #136,Healthcare,Kolkata,Mid-Market,243,20360000.0,Growth Tier 2,rep_cs_02,div_cyber_sec,14890000.0,2026-06-20,12,Active,BBB,2026-04-06 16:10:31.961648
+CUST-1137,Zenith Consulting Group,Retail,Delhi NCR,Large Enterprise,5339,225790000.0,Strategic Tier 1,rep_uc_02,div_unif_comm,17271500.0,2026-06-24,15,Active,AAA,2025-05-24 16:10:31.961648
+CUST-1138,BlueStar Consulting Group,IT Services,Delhi NCR,Mid-Market,579,14320000.0,Growth Tier 2,rep_ec_01,div_ent_comp,10120000.0,2026-10-31,10,Active,AA,2025-08-22 16:10:31.961648
+CUST-1139,Tata Global Infotech #139,IT Services,Delhi NCR,Mid-Market,596,23530000.0,Growth Tier 2,rep_ec_02,div_ent_comp,7545000.0,2026-01-03,8,Expanding,A,2025-10-27 16:10:31.962658
+CUST-1140,AlphaCore Enterprises #140,Telecommunications,Hyderabad,SMB,68,4760000.0,Standard Tier 3,rep_uc_02,div_unif_comm,2120000.0,2026-03-31,3,Dormant,A,2025-07-11 16:10:31.962658
+CUST-1141,Synergy Networks,Banking and Financial Services,Pune,Enterprise,1445,65590000.0,Strategic Tier 1,rep_uc_01,div_unif_comm,22616000.0,2026-05-28,18,Expanding,AA,2026-01-30 16:10:31.962658
+CUST-1142,Reliance Digital Labs #142,Education,Kolkata,SMB,191,5360000.0,Standard Tier 3,rep_cdc_01,div_cloud_dc,2512500.0,2026-04-20,3,Expanding,AAA,2025-07-22 16:10:31.962658
+CUST-1143,Crestview Software Solutions,Government,Ahmedabad,Enterprise,1102,36270000.0,Strategic Tier 1,rep_cs_01,div_cyber_sec,15900000.0,2026-11-20,14,Active,AA,2025-06-16 16:10:31.962658
+CUST-1144,Indus Industries Ltd,Healthcare,Ahmedabad,Mid-Market,256,22130000.0,Growth Tier 2,rep_ss_01,div_soft_serv,16105000.0,2026-08-11,10,Active,AAA,2025-10-16 16:10:31.962658
+CUST-1145,BlueStar Enterprises #145,Banking and Financial Services,Pune,SMB,191,3870000.0,Standard Tier 3,rep_uc_02,div_unif_comm,3225000.0,2026-01-08,3,Expanding,AAA,2025-12-13 16:10:31.962658
+CUST-1146,Quantum Digital Labs,Healthcare,Chennai,Enterprise,968,71260000.0,Strategic Tier 1,rep_ec_01,div_ent_comp,19765000.0,2026-05-10,10,Active,AA,2025-09-05 16:10:31.962658
+CUST-1147,Metropolis Financial Services #147,Government,Mumbai,Mid-Market,758,12920000.0,Growth Tier 2,rep_cs_02,div_cyber_sec,11383000.0,2026-07-24,9,Active,A,2025-04-14 16:10:31.963604
+CUST-1148,CyberShield Biotech Corp,Banking and Financial Services,Mumbai,SMB,156,4920000.0,Standard Tier 3,rep_ni_02,div_net_infra,7580000.0,2026-11-17,6,Expanding,AA,2025-07-12 16:10:31.963604
+CUST-1149,Aegis Networks,Government,Delhi NCR,Enterprise,2909,58080000.0,Strategic Tier 1,rep_cs_01,div_cyber_sec,18427000.0,2026-11-01,12,Active,AAA,2025-09-23 16:10:31.964647
+CUST-1150,Indus Global Infotech,IT Services,Pune,Large Enterprise,13082,156900000.0,Strategic Tier 1,rep_ni_02,div_net_infra,24375000.0,2026-10-15,20,At Risk,A,2025-11-21 16:10:31.964647

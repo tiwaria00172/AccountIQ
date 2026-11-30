@@ -1,0 +1,13 @@
+﻿id,name,email,division_id,expertise,region,active_opportunity_count,quota_target,won_revenue,availability_status
+rep_cdc_01,Amitabh Sen,amitabh.s@creativenewtech.com,div_cloud_dc,"Disaster Recovery as a Service, Hybrid Cloud, Kube Infrastructure",East,50,6500000.0,520000.0,Available
+rep_cdc_02,Neha Joshi,neha.j@creativenewtech.com,div_cloud_dc,"DC Cooling/Power, Backup Storage, Multi-Cloud Orchestration",West,32,6500000.0,3800000.0,Available
+rep_cs_01,Arjun Singhania,arjun.s@creativenewtech.com,div_cyber_sec,"Next-Gen Firewalls, Zero Trust, Cloud Security Posture",North,39,7000000.0,5600000.0,Available
+rep_cs_02,Sneha Iyer,sneha.i@creativenewtech.com,div_cyber_sec,"EDR/XDR, Email Security, SOC Automation & SIEM",South,37,7000000.0,1140000.0,Available
+rep_ec_01,Vikram Malhotra,vikram.m@creativenewtech.com,div_ent_comp,"HCI, Multi-socket Servers, SAN Storage",North,24,7500000.0,4820000.0,Available
+rep_ec_02,Pooja Hegde,pooja.h@creativenewtech.com,div_ent_comp,"Enterprise Storage, Backup Appliances, GPU Workstations",West,33,7500000.0,2920000.0,Available
+rep_ni_01,Rahul Deshmukh,rahul.d@creativenewtech.com,div_net_infra,"Core/Access Switches, SD-WAN, Campus WiFi 6/7",West,23,6000000.0,440000.0,Available
+rep_ni_02,Kavita Rao,kavita.r@creativenewtech.com,div_net_infra,"Data Center Fabric, Optical Networking, Load Balancers",South,53,6000000.0,114000.0,Busy
+rep_ss_01,Rohan Mehra,rohan.m@creativenewtech.com,div_soft_serv,"Enterprise SaaS Licensing, Virtualization, ITSM Tools",North,36,5000000.0,3200000.0,Available
+rep_ss_02,Divya Nair,divya.n@creativenewtech.com,div_soft_serv,"Annual Maintenance Contracts, Cloud Subscriptions, DevOps Tools",South,36,5000000.0,2900000.0,On Leave
+rep_uc_01,Sanjay Verma,sanjay.v@creativenewtech.com,div_unif_comm,"Smart Board Systems, Executive Telepresence, Acoustic Pods",North,37,4000000.0,840000.0,Available
+rep_uc_02,Ananya Pillai,ananya.p@creativenewtech.com,div_unif_comm,"Teams/Zoom Room Kits, IP Phones, Enterprise Headsets",West,37,4000000.0,950000.0,Available

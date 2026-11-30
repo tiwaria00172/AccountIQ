@@ -1,0 +1,119 @@
+graph TB
+    %% =========================================================================
+    %% AccountIQ System Architecture Diagram
+    %% Creative Newtech Limited × E-Cell, IIT Bombay Hackathon (Problem Statement 1)
+    %% =========================================================================
+
+    subgraph L1 ["LAYER 1: USER INTERFACE & PERSONA EXPERIENCES"]
+        direction LR
+        P1["👤 Sales Representative<br/>• My Workspace<br/>• Deal Triage & Notes<br/>• Quota Tracker"]
+        P2["👥 Sales Manager<br/>• Team Pipeline<br/>• Workload Dispatcher<br/>• Rep Assignment"]
+        P3["👔 Executive / Admin<br/>• Cross-Division View<br/>• Pilot Scorecard<br/>• Data Quality Audit"]
+        
+        UI_CORE["💻 React 19 + TypeScript SPA<br/>• Tailwind CSS v4 & Neura Design System<br/>• Recharts Visualizations<br/>• Lucide Icons & Responsive Views"]
+        
+        P1 --> UI_CORE
+        P2 --> UI_CORE
+        P3 --> UI_CORE
+    end
+
+    subgraph L2 ["LAYER 2: BACKEND APPLICATION & API SERVICES (FastAPI)"]
+        direction TB
+        API_GW["🌐 FastAPI REST Gateway (/api)<br/>CORS • Lifespan Management • Unified Static SPA Hosting"]
+        
+        subgraph SERVICES ["Core Business Services"]
+            SVC_CUST["Customer Intelligence Service<br/>Whitespace Detection & Profile Insights"]
+            SVC_ROUT["Deterministic Routing Engine<br/>Division Match • Territory • Workload Balance"]
+            SVC_OPP["Opportunity Lifecycle Service<br/>8-Stage Kanban • Notes • History Audit"]
+            SVC_ANL["Analytics & Aggregation Engine<br/>Pipeline Velocity • Quotas • Aging"]
+            SVC_PILOT["Pilot Performance Engine<br/>10 KPI Tracking • Roadmap • Decision Gate"]
+        end
+
+        API_GW --> SVC_CUST
+        API_GW --> SVC_ROUT
+        API_GW --> SVC_OPP
+        API_GW --> SVC_ANL
+        API_GW --> SVC_PILOT
+    end
+
+    subgraph L3 ["LAYER 3: AI RECOMMENDATION & SCORING INTELLIGENCE"]
+        direction TB
+        REC_ENG["🧠 Hybrid Recommendation Engine (Local execution, no paid API keys required)"]
+        
+        subgraph ALGORITHMS ["Recommendation Models & Logic"]
+            ALG_ASSOC["Historical Affinity & Co-occurrence<br/>Jaccard & Frequency Affinity (Weight: 25%)"]
+            ALG_WHITE["Divisional Whitespace Analysis<br/>Unpenetrated Business Units (Weight: 20%)"]
+            ALG_COMPAT["Product Compatibility Graph<br/>Hardware/Software Cross-Sell (Weight: 20%)"]
+            ALG_SIGNAL["Business Signal Detection<br/>Expansion, Funding, Compliance (Weight: 15%)"]
+            ALG_RECENCY["Interaction & Recency Scoring<br/>QBRs, Support Inquiries, Sentiment (Weight: 10%)"]
+            ALG_MARGIN["Commercial Value & Margin<br/>Revenue Impact & Distributor Margin (Weight: 10%)"]
+        end
+
+        subgraph BUNDLER ["Integrated Solution Bundler"]
+            SOL_1["Smart Office & Hybrid Work Infrastructure (AV + NET + SEC)"]
+            SOL_2["Enterprise Cloud Migration & Storage Suite (CLD + NET + CMP)"]
+            SOL_3["Zero Trust Endpoint & Perimeter Security (SEC + NET)"]
+            SOL_4["Modern Data Center Compute & Power Stack (CMP + CLD)"]
+            SOL_5["Next-Gen Retail & Campus Connectivity (NET + CON)"]
+        end
+
+        REC_ENG --> ALG_ASSOC
+        REC_ENG --> ALG_WHITE
+        REC_ENG --> ALG_COMPAT
+        REC_ENG --> ALG_SIGNAL
+        REC_ENG --> ALG_RECENCY
+        REC_ENG --> ALG_MARGIN
+        REC_ENG --> BUNDLER
+    end
+
+    subgraph L4 ["LAYER 4: PERSISTENCE & DATA INTEGRATION LAYER"]
+        direction LR
+        ORM["SQLAlchemy ORM (SQLite / PostgreSQL Ready)"]
+        
+        subgraph TABLES ["Relational Schema (accountiq.db)"]
+            T_CUST["Customers (150)"]
+            T_PROD["Products (35)"]
+            T_DIV["Divisions (6)"]
+            T_REP["Sales Reps (12)"]
+            T_PURCH["Purchases (1,474)"]
+            T_INT["Interactions (500)"]
+            T_SIG["Signals (150)"]
+            T_OPP["Opportunities (452)"]
+            T_HIST["History (454)"]
+            T_METRIC["Pilot KPIs (10)"]
+        end
+
+        ORM --> TABLES
+    end
+
+    subgraph L5 ["LAYER 5: COMMERCIAL VALUE DELIVERABLES & OUTCOMES"]
+        direction LR
+        OUT_OPP["🎯 452 AI Opportunities<br/>(₹460.9M Identified Pipeline)"]
+        OUT_ROUT["📬 Automated Sales Routing<br/>(100% Account Division Match)"]
+        OUT_STAGE["📈 8-Stage Pipeline Tracking<br/>(From Identified to Won/Lost)"]
+        OUT_SCORE["📊 6-Month Pilot Scorecard<br/>(Clear Scale / Stop Evaluation)"]
+    end
+
+    %% Cross-Layer Interconnections
+    UI_CORE <==>|"REST HTTP/JSON (Port 8000 / 5173)"| API_GW
+    SERVICES <==>|"Feature Extraction & Candidate Deals"| REC_ENG
+    SERVICES <==>|"Query & Transaction Persistence"| ORM
+    REC_ENG <==>|"Read Profiles, Invoices & Signals"| ORM
+    SERVICES ==>|"Live Dashboards & Audit Records"| L5
+
+    %% Styling
+    classDef persona fill:#EEF3FF,stroke:#347EFF,stroke-width:1.5px,color:#10213F;
+    classDef ui fill:#FFFFFF,stroke:#347EFF,stroke-width:2px,color:#10213F;
+    classDef api fill:#10213F,stroke:#347EFF,stroke-width:2px,color:#FFFFFF;
+    classDef service fill:#FFFFFF,stroke:#DCE4F2,stroke-width:1.5px,color:#10213F;
+    classDef ai fill:#F6F8FF,stroke:#2563EB,stroke-width:2px,color:#10213F;
+    classDef data fill:#FFFFFF,stroke:#667A9E,stroke-width:1.5px,color:#10213F;
+    classDef output fill:#269C68,stroke:#16A34A,stroke-width:1.5px,color:#FFFFFF;
+
+    class P1,P2,P3 persona;
+    class UI_CORE ui;
+    class API_GW api;
+    class SVC_CUST,SVC_ROUT,SVC_OPP,SVC_ANL,SVC_PILOT,SOL_1,SOL_2,SOL_3,SOL_4,SOL_5 service;
+    class REC_ENG,ALG_ASSOC,ALG_WHITE,ALG_COMPAT,ALG_SIGNAL,ALG_RECENCY,ALG_MARGIN ai;
+    class ORM,T_CUST,T_PROD,T_DIV,T_REP,T_PURCH,T_INT,T_SIG,T_OPP,T_HIST,T_METRIC data;
+    class OUT_OPP,OUT_ROUT,OUT_STAGE,OUT_SCORE output;

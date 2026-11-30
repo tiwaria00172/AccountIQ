@@ -1,0 +1,7 @@
+﻿id,name,code,description,target_quarterly_revenue
+div_cloud_dc,Cloud & Data Centre,CDC,"Hybrid cloud gateways, DC virtualization, backup & disaster recovery appliances.",13000000.0
+div_cyber_sec,Cybersecurity,CS,"Next-gen firewalls, endpoint detection & response, zero-trust network access, and SIEM.",14000000.0
+div_ent_comp,Enterprise Computing,EC,"High-performance servers, enterprise storage arrays, HCI, and compute infrastructure.",15000000.0
+div_net_infra,Networking & Infrastructure,NI,"Enterprise switches, routers, SD-WAN, wireless APs, and optical transport.",12000000.0
+div_soft_serv,Software & Services,SS,"Enterprise productivity suites, IT service management, virtualization licenses, and annual maintenance contracts.",10000000.0
+div_unif_comm,Unified Communications,UC,"Video conferencing endpoints, IP telephony, smart meeting room hubs, and headsets.",8000000.0

@@ -1,0 +1,455 @@
+﻿id,opportunity_id,from_status,to_status,changed_by,change_reason,timestamp
+1,OPP-4001,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-19 16:11:54.404171
+2,OPP-4002,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-22 16:11:54.405174
+3,OPP-4003,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-17 16:11:54.405174
+4,OPP-4004,None,Won,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-22 16:11:54.433055
+5,OPP-4005,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-23 16:11:54.433055
+6,OPP-4006,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-01 16:11:54.434057
+7,OPP-4007,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-05 16:11:54.479545
+8,OPP-4008,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-29 16:11:54.479545
+9,OPP-4009,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-21 16:11:54.480525
+10,OPP-4010,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-31 16:11:54.512000
+11,OPP-4011,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-11 16:11:54.512000
+12,OPP-4012,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-17 16:11:54.512951
+13,OPP-4013,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-04 16:11:54.560396
+14,OPP-4014,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-03 16:11:54.564395
+15,OPP-4015,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-21 16:11:54.564395
+16,OPP-4016,None,Negotiation,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-23 16:11:54.654825
+17,OPP-4017,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-12 16:11:54.654825
+18,OPP-4018,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-16 16:11:54.654825
+19,OPP-4019,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-21 16:11:54.713523
+20,OPP-4020,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-25 16:11:54.715034
+21,OPP-4021,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-20 16:11:54.715034
+22,OPP-4022,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-03 16:11:54.784859
+23,OPP-4023,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-20 16:11:54.784859
+24,OPP-4024,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-30 16:11:54.784859
+25,OPP-4025,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-08 16:11:54.815438
+26,OPP-4026,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-14 16:11:54.815438
+27,OPP-4027,None,Proposal Sent,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-13 16:11:54.815438
+28,OPP-4028,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-04 16:11:54.860502
+29,OPP-4029,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-09 16:11:54.860502
+30,OPP-4030,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-22 16:11:54.860502
+31,OPP-4031,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-18 16:11:54.918750
+32,OPP-4032,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-25 16:11:54.918750
+33,OPP-4033,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-16 16:11:54.918750
+34,OPP-4034,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-21 16:11:54.982612
+35,OPP-4035,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-16 16:11:54.983125
+36,OPP-4036,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-13 16:11:54.983636
+37,OPP-4037,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-14 16:11:55.057616
+38,OPP-4038,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-06 16:11:55.057616
+39,OPP-4039,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-29 16:11:55.057616
+40,OPP-4040,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-09 16:11:55.108759
+41,OPP-4041,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-22 16:11:55.109794
+42,OPP-4042,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-23 16:11:55.109794
+43,OPP-4043,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-01 16:11:55.179040
+44,OPP-4044,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-29 16:11:55.180565
+45,OPP-4045,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-16 16:11:55.180565
+46,OPP-4046,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-05 16:11:55.216326
+47,OPP-4047,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-31 16:11:55.217335
+48,OPP-4048,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-18 16:11:55.217335
+49,OPP-4049,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-18 16:11:55.254993
+50,OPP-4050,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-30 16:11:55.257522
+51,OPP-4051,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-18 16:11:55.258520
+52,OPP-4052,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-23 16:11:55.305680
+53,OPP-4053,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-26 16:11:55.305680
+54,OPP-4054,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-26 16:11:55.306678
+55,OPP-4055,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-20 16:11:55.369078
+56,OPP-4056,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-03 16:11:55.370075
+57,OPP-4057,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-23 16:11:55.370075
+58,OPP-4058,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-23 16:11:55.401746
+59,OPP-4059,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-25 16:11:55.401746
+60,OPP-4060,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-01 16:11:55.401746
+61,OPP-4061,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-24 16:11:55.457174
+62,OPP-4062,None,Won,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-27 16:11:55.458177
+63,OPP-4063,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-16 16:11:55.458177
+64,OPP-4064,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-28 16:11:55.508530
+65,OPP-4065,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-21 16:11:55.508530
+66,OPP-4066,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-02 16:11:55.508530
+67,OPP-4067,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-25 16:11:55.554331
+68,OPP-4068,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-01 16:11:55.554331
+69,OPP-4069,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-20 16:11:55.555347
+70,OPP-4070,None,Negotiation,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-18 16:11:55.596626
+71,OPP-4071,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-19 16:11:55.596626
+72,OPP-4072,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-07 16:11:55.597250
+73,OPP-4073,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-24 16:11:55.647487
+74,OPP-4074,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-11 16:11:55.648588
+75,OPP-4075,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-29 16:11:55.648588
+76,OPP-4076,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-10 16:11:55.688815
+77,OPP-4077,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-23 16:11:55.688815
+78,OPP-4078,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-18 16:11:55.688815
+79,OPP-4079,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-11 16:11:55.761010
+80,OPP-4080,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-05 16:11:55.762015
+81,OPP-4081,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-27 16:11:55.762015
+82,OPP-4082,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-13 16:11:55.827538
+83,OPP-4083,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-01 16:11:55.828539
+84,OPP-4084,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-16 16:11:55.828539
+85,OPP-4085,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-07 16:11:55.863399
+86,OPP-4086,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-23 16:11:55.864409
+87,OPP-4087,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-20 16:11:55.864409
+88,OPP-4088,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-10 16:11:55.925336
+89,OPP-4089,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-16 16:11:55.926335
+90,OPP-4090,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-23 16:11:55.926850
+91,OPP-4091,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-04 16:11:56.021208
+92,OPP-4092,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-15 16:11:56.022226
+93,OPP-4093,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-20 16:11:56.022226
+94,OPP-4094,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-12 16:11:56.084815
+95,OPP-4095,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-06 16:11:56.084815
+96,OPP-4096,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-13 16:11:56.086425
+97,OPP-4097,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-12 16:11:56.180680
+98,OPP-4098,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-13 16:11:56.180680
+99,OPP-4099,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-21 16:11:56.180680
+100,OPP-4100,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-18 16:11:56.296334
+101,OPP-4101,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-10 16:11:56.296962
+102,OPP-4102,None,Proposal Sent,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-15 16:11:56.297969
+103,OPP-4103,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-04 16:11:56.425179
+104,OPP-4104,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-18 16:11:56.425179
+105,OPP-4105,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-30 16:11:56.425179
+106,OPP-4106,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-01 16:11:56.539347
+107,OPP-4107,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-19 16:11:56.540344
+108,OPP-4108,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-23 16:11:56.540344
+109,OPP-4109,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-23 16:11:56.667555
+110,OPP-4110,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-25 16:11:56.667555
+111,OPP-4111,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-22 16:11:56.668649
+112,OPP-4112,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-24 16:11:56.750172
+113,OPP-4113,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-07 16:11:56.750172
+114,OPP-4114,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-28 16:11:56.750172
+115,OPP-4115,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-17 16:11:56.855432
+116,OPP-4116,None,Negotiation,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-26 16:11:56.856438
+117,OPP-4117,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-27 16:11:56.856438
+118,OPP-4118,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-14 16:11:56.965552
+119,OPP-4119,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-03 16:11:56.965552
+120,OPP-4120,None,Proposal Sent,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-03 16:11:56.966555
+121,OPP-4121,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-27 16:11:57.081294
+122,OPP-4122,None,Negotiation,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-03 16:11:57.081294
+123,OPP-4123,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-16 16:11:57.082215
+124,OPP-4124,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-02 16:11:57.189364
+125,OPP-4125,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-11 16:11:57.189364
+126,OPP-4126,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-10 16:11:57.191292
+127,OPP-4127,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-28 16:11:57.287009
+128,OPP-4128,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-27 16:11:57.288023
+129,OPP-4129,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-31 16:11:57.289037
+130,OPP-4130,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-28 16:11:57.381183
+131,OPP-4131,None,Negotiation,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-19 16:11:57.382183
+132,OPP-4132,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-28 16:11:57.382183
+133,OPP-4133,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-17 16:11:57.495106
+134,OPP-4134,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-12 16:11:57.496634
+135,OPP-4135,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-26 16:11:57.496634
+136,OPP-4136,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-12 16:11:57.584893
+137,OPP-4137,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-09 16:11:57.586424
+138,OPP-4138,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-26 16:11:57.587438
+139,OPP-4139,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-01 16:11:57.695758
+140,OPP-4140,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-17 16:11:57.696757
+141,OPP-4141,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-01 16:11:57.697880
+142,OPP-4142,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-17 16:11:57.822774
+143,OPP-4143,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-06 16:11:57.823770
+144,OPP-4144,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-21 16:11:57.824769
+145,OPP-4145,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-22 16:11:57.941362
+146,OPP-4146,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-26 16:11:57.942362
+147,OPP-4147,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-24 16:11:57.942362
+148,OPP-4148,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-17 16:11:58.049928
+149,OPP-4149,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-18 16:11:58.049928
+150,OPP-4150,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-18 16:11:58.049928
+151,OPP-4151,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-01 16:11:58.142191
+152,OPP-4152,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-24 16:11:58.142191
+153,OPP-4153,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-15 16:11:58.143207
+154,OPP-4154,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-03 16:11:58.245289
+155,OPP-4155,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-05 16:11:58.245803
+156,OPP-4156,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-31 16:11:58.246360
+157,OPP-4157,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-06 16:11:58.329994
+158,OPP-4158,None,Won,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-29 16:11:58.331022
+159,OPP-4159,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-16 16:11:58.331537
+160,OPP-4160,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-14 16:11:58.439137
+161,OPP-4161,None,Won,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-07 16:11:58.439137
+162,OPP-4162,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-21 16:11:58.439137
+163,OPP-4163,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-17 16:11:58.538374
+164,OPP-4164,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-19 16:11:58.539395
+165,OPP-4165,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-13 16:11:58.539395
+166,OPP-4166,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-15 16:11:58.633394
+167,OPP-4167,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-28 16:11:58.633394
+168,OPP-4168,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-17 16:11:58.634382
+169,OPP-4169,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-12 16:11:58.730105
+170,OPP-4170,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-15 16:11:58.730105
+171,OPP-4171,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-20 16:11:58.730105
+172,OPP-4172,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-22 16:11:58.809609
+173,OPP-4173,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-16 16:11:58.812606
+174,OPP-4174,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-16 16:11:58.813605
+175,OPP-4175,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-10 16:11:58.912583
+176,OPP-4176,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-09 16:11:58.912583
+177,OPP-4177,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-30 16:11:58.913583
+178,OPP-4178,None,Won,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-18 16:11:58.985283
+179,OPP-4179,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-25 16:11:58.985283
+180,OPP-4180,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-14 16:11:58.985283
+181,OPP-4181,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-18 16:11:59.066689
+182,OPP-4182,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-01 16:11:59.066689
+183,OPP-4183,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-29 16:11:59.067702
+184,OPP-4184,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-21 16:11:59.158833
+185,OPP-4185,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-03 16:11:59.159842
+186,OPP-4186,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-31 16:11:59.159842
+187,OPP-4187,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-28 16:11:59.244956
+188,OPP-4188,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-03 16:11:59.244956
+189,OPP-4189,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-25 16:11:59.244956
+190,OPP-4190,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-24 16:11:59.304783
+191,OPP-4191,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-27 16:11:59.304783
+192,OPP-4192,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-27 16:11:59.304783
+193,OPP-4193,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-19 16:11:59.393990
+194,OPP-4194,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-26 16:11:59.393990
+195,OPP-4195,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-29 16:11:59.394984
+196,OPP-4196,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-02 16:11:59.479269
+197,OPP-4197,None,Won,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-15 16:11:59.479269
+198,OPP-4198,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-18 16:11:59.480269
+199,OPP-4199,None,Won,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-19 16:11:59.553161
+200,OPP-4200,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-21 16:11:59.553161
+201,OPP-4201,None,Proposal Sent,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-07 16:11:59.554161
+202,OPP-4202,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-24 16:11:59.637838
+203,OPP-4203,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-18 16:11:59.637838
+204,OPP-4204,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-20 16:11:59.638846
+205,OPP-4205,None,Won,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-30 16:11:59.730591
+206,OPP-4206,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-31 16:11:59.731590
+207,OPP-4207,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-13 16:11:59.732599
+208,OPP-4208,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-20 16:11:59.815447
+209,OPP-4209,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-07 16:11:59.816467
+210,OPP-4210,None,Proposal Sent,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-03 16:11:59.816467
+211,OPP-4211,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-22 16:11:59.888710
+212,OPP-4212,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-16 16:11:59.889702
+213,OPP-4213,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-26 16:11:59.889702
+214,OPP-4214,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-31 16:11:59.954362
+215,OPP-4215,None,Negotiation,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-13 16:11:59.955372
+216,OPP-4216,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-17 16:11:59.955372
+217,OPP-4217,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-17 16:12:00.046229
+218,OPP-4218,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-17 16:12:00.047467
+219,OPP-4219,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-17 16:12:00.047467
+220,OPP-4220,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-19 16:12:00.129934
+221,OPP-4221,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-15 16:12:00.129934
+222,OPP-4222,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-04 16:12:00.130927
+223,OPP-4223,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-17 16:12:00.235416
+224,OPP-4224,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-15 16:12:00.235416
+225,OPP-4225,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-20 16:12:00.236439
+226,OPP-4226,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-01 16:12:00.312750
+227,OPP-4227,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-24 16:12:00.312750
+228,OPP-4228,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-18 16:12:00.313748
+229,OPP-4229,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-15 16:12:00.393325
+230,OPP-4230,None,Negotiation,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-07 16:12:00.394312
+231,OPP-4231,None,Proposal Sent,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-14 16:12:00.394312
+232,OPP-4232,None,Negotiation,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-16 16:12:00.480962
+233,OPP-4233,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-25 16:12:00.480962
+234,OPP-4234,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-14 16:12:00.480962
+235,OPP-4235,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-21 16:12:00.583954
+236,OPP-4236,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-29 16:12:00.584974
+237,OPP-4237,None,Proposal Sent,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-25 16:12:00.586487
+238,OPP-4238,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-12 16:12:00.667598
+239,OPP-4239,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-25 16:12:00.667598
+240,OPP-4240,None,Proposal Sent,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-05 16:12:00.667598
+241,OPP-4241,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-13 16:12:00.756471
+242,OPP-4242,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-22 16:12:00.756471
+243,OPP-4243,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-25 16:12:00.756471
+244,OPP-4244,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-08 16:12:00.830835
+245,OPP-4245,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-06 16:12:00.830835
+246,OPP-4246,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-08 16:12:00.831836
+247,OPP-4247,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-17 16:12:00.914352
+248,OPP-4248,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-08 16:12:00.915352
+249,OPP-4249,None,Proposal Sent,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-23 16:12:00.916352
+250,OPP-4250,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-09 16:12:01.001694
+251,OPP-4251,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-07 16:12:01.001694
+252,OPP-4252,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-29 16:12:01.003695
+253,OPP-4253,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-16 16:12:01.109303
+254,OPP-4254,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-13 16:12:01.109303
+255,OPP-4255,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-25 16:12:01.110302
+256,OPP-4256,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-02 16:12:01.189338
+257,OPP-4257,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-14 16:12:01.189338
+258,OPP-4258,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-19 16:12:01.190314
+259,OPP-4259,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-13 16:12:01.272037
+260,OPP-4260,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-14 16:12:01.273041
+261,OPP-4261,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-27 16:12:01.273041
+262,OPP-4262,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-18 16:12:01.369563
+263,OPP-4263,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-25 16:12:01.369563
+264,OPP-4264,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-17 16:12:01.370146
+265,OPP-4265,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-06 16:12:01.453943
+266,OPP-4266,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-18 16:12:01.454949
+267,OPP-4267,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-02 16:12:01.454949
+268,OPP-4268,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-10 16:12:01.576316
+269,OPP-4269,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-20 16:12:01.576857
+270,OPP-4270,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-18 16:12:01.576857
+271,OPP-4271,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-06 16:12:01.674874
+272,OPP-4272,None,Won,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-01 16:12:01.676385
+273,OPP-4273,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-07 16:12:01.677393
+274,OPP-4274,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-17 16:12:01.769401
+275,OPP-4275,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-29 16:12:01.770415
+276,OPP-4276,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-22 16:12:01.770415
+277,OPP-4277,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-17 16:12:01.905344
+278,OPP-4278,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-14 16:12:01.906854
+279,OPP-4279,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-04 16:12:01.907871
+280,OPP-4280,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-20 16:12:02.035552
+281,OPP-4281,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-06 16:12:02.035552
+282,OPP-4282,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-18 16:12:02.035552
+283,OPP-4283,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-05 16:12:02.150785
+284,OPP-4284,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-02 16:12:02.151791
+285,OPP-4285,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-04 16:12:02.151791
+286,OPP-4286,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-04 16:12:02.252285
+287,OPP-4287,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-17 16:12:02.253284
+288,OPP-4288,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-30 16:12:02.254291
+289,OPP-4289,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-25 16:12:02.371839
+290,OPP-4290,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-13 16:12:02.372840
+291,OPP-4291,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-04 16:12:02.372840
+292,OPP-4292,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-23 16:12:02.458951
+293,OPP-4293,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-26 16:12:02.459949
+294,OPP-4294,None,Proposal Sent,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-30 16:12:02.459949
+295,OPP-4295,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-18 16:12:02.541841
+296,OPP-4296,None,Won,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-18 16:12:02.541841
+297,OPP-4297,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-25 16:12:02.542847
+298,OPP-4298,None,Negotiation,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-09 16:12:02.675731
+299,OPP-4299,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-22 16:12:02.676256
+300,OPP-4300,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-17 16:12:02.676256
+301,OPP-4301,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-12 16:12:02.790449
+302,OPP-4302,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-31 16:12:02.791462
+303,OPP-4303,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-25 16:12:02.791462
+304,OPP-4304,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-20 16:12:02.855432
+305,OPP-4305,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-16 16:12:02.855432
+306,OPP-4306,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-23 16:12:02.856332
+307,OPP-4307,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-09 16:12:02.931000
+308,OPP-4308,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-06 16:12:02.932000
+309,OPP-4309,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-01 16:12:02.932000
+310,OPP-4310,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-10 16:12:03.032779
+311,OPP-4311,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-17 16:12:03.032779
+312,OPP-4312,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-09 16:12:03.033764
+313,OPP-4313,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-05 16:12:03.203769
+314,OPP-4314,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-06 16:12:03.203769
+315,OPP-4315,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-04 16:12:03.204774
+316,OPP-4316,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-12 16:12:03.275389
+317,OPP-4317,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-04 16:12:03.276385
+318,OPP-4318,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-05 16:12:03.276893
+319,OPP-4319,None,Won,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-19 16:12:03.387477
+320,OPP-4320,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-18 16:12:03.388476
+321,OPP-4321,None,Proposal Sent,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-30 16:12:03.388476
+322,OPP-4322,None,Won,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-05 16:12:03.493343
+323,OPP-4323,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-24 16:12:03.494326
+324,OPP-4324,None,Proposal Sent,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-20 16:12:03.494326
+325,OPP-4325,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-15 16:12:03.577558
+326,OPP-4326,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-24 16:12:03.577558
+327,OPP-4327,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-20 16:12:03.577558
+328,OPP-4328,None,Negotiation,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-03 16:12:03.680426
+329,OPP-4329,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-09 16:12:03.681415
+330,OPP-4330,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-25 16:12:03.681415
+331,OPP-4331,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-23 16:12:03.784094
+332,OPP-4332,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-21 16:12:03.784094
+333,OPP-4333,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-31 16:12:03.784094
+334,OPP-4334,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-01 16:12:03.904995
+335,OPP-4335,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-17 16:12:03.906511
+336,OPP-4336,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-15 16:12:03.906511
+337,OPP-4337,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-21 16:12:04.036481
+338,OPP-4338,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-09 16:12:04.036481
+339,OPP-4339,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-01 16:12:04.038511
+340,OPP-4340,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-06 16:12:04.160968
+341,OPP-4341,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-22 16:12:04.160968
+342,OPP-4342,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-27 16:12:04.163485
+343,OPP-4343,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-21 16:12:04.291806
+344,OPP-4344,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-30 16:12:04.291806
+345,OPP-4345,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-19 16:12:04.291806
+346,OPP-4346,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-08 16:12:04.369588
+347,OPP-4347,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-17 16:12:04.369588
+348,OPP-4348,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-19 16:12:04.369588
+349,OPP-4349,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-15 16:12:04.484118
+350,OPP-4350,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-26 16:12:04.485118
+351,OPP-4351,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-12 16:12:04.485118
+352,OPP-4352,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-26 16:12:04.571770
+353,OPP-4353,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-01 16:12:04.572799
+354,OPP-4354,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-17 16:12:04.573774
+355,OPP-4355,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-30 16:12:04.656258
+356,OPP-4356,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-27 16:12:04.657292
+357,OPP-4357,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-25 16:12:04.657292
+358,OPP-4358,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-08 16:12:04.759440
+359,OPP-4359,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-23 16:12:04.761450
+360,OPP-4360,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-06 16:12:04.761450
+361,OPP-4361,None,Won,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-03 16:12:04.880391
+362,OPP-4362,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-01 16:12:04.880391
+363,OPP-4363,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-25 16:12:04.880391
+364,OPP-4364,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-16 16:12:04.951803
+365,OPP-4365,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-18 16:12:04.951803
+366,OPP-4366,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-10 16:12:04.951803
+367,OPP-4367,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-24 16:12:05.033189
+368,OPP-4368,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-25 16:12:05.033189
+369,OPP-4369,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-12 16:12:05.034110
+370,OPP-4370,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-19 16:12:05.134047
+371,OPP-4371,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-02 16:12:05.134047
+372,OPP-4372,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-12 16:12:05.135053
+373,OPP-4373,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-15 16:12:05.239711
+374,OPP-4374,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-01 16:12:05.240613
+375,OPP-4375,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-27 16:12:05.241662
+376,OPP-4376,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-06 16:12:05.334732
+377,OPP-4377,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-10 16:12:05.334732
+378,OPP-4378,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-01 16:12:05.337347
+379,OPP-4379,None,Won,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-24 16:12:05.457243
+380,OPP-4380,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-02 16:12:05.458251
+381,OPP-4381,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-22 16:12:05.458251
+382,OPP-4382,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-21 16:12:05.574592
+383,OPP-4383,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-05 16:12:05.574592
+384,OPP-4384,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-21 16:12:05.575600
+385,OPP-4385,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-19 16:12:05.678343
+386,OPP-4386,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-07 16:12:05.679342
+387,OPP-4387,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-17 16:12:05.679342
+388,OPP-4388,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-14 16:12:05.812168
+389,OPP-4389,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-18 16:12:05.813179
+390,OPP-4390,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-23 16:12:05.813179
+391,OPP-4391,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-10 16:12:05.920914
+392,OPP-4392,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-13 16:12:05.920914
+393,OPP-4393,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-10 16:12:05.921918
+394,OPP-4394,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-06 16:12:06.001439
+395,OPP-4395,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-02 16:12:06.001439
+396,OPP-4396,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-26 16:12:06.002335
+397,OPP-4397,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-03 16:12:06.098260
+398,OPP-4398,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-19 16:12:06.098260
+399,OPP-4399,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-16 16:12:06.099250
+400,OPP-4400,None,Won,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-18 16:12:06.212027
+401,OPP-4401,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-22 16:12:06.213044
+402,OPP-4402,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-04 16:12:06.213044
+403,OPP-4403,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-18 16:12:06.309398
+404,OPP-4404,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-19 16:12:06.310460
+405,OPP-4405,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-09 16:12:06.310460
+406,OPP-4406,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-22 16:12:06.414886
+407,OPP-4407,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-20 16:12:06.414886
+408,OPP-4408,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-07 16:12:06.414886
+409,OPP-4409,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-23 16:12:06.524484
+410,OPP-4410,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-12 16:12:06.524484
+411,OPP-4411,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-14 16:12:06.525483
+412,OPP-4412,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-30 16:12:06.608466
+413,OPP-4413,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-24 16:12:06.608466
+414,OPP-4414,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-19 16:12:06.609573
+415,OPP-4415,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-17 16:12:06.679162
+416,OPP-4416,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-08 16:12:06.679162
+417,OPP-4417,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-11 16:12:06.679162
+418,OPP-4418,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-13 16:12:06.756294
+419,OPP-4419,None,Negotiation,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-18 16:12:06.756294
+420,OPP-4420,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-07 16:12:06.757320
+421,OPP-4421,None,Proposal Sent,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-21 16:12:06.831946
+422,OPP-4422,None,Negotiation,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-11 16:12:06.831946
+423,OPP-4423,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-06 16:12:06.831946
+424,OPP-4424,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-03 16:12:06.931565
+425,OPP-4425,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-04 16:12:06.931565
+426,OPP-4426,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-23 16:12:06.931565
+427,OPP-4427,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-04 16:12:07.012145
+428,OPP-4428,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-12 16:12:07.013149
+429,OPP-4429,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-25 16:12:07.013149
+430,OPP-4430,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-14 16:12:07.094744
+431,OPP-4431,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-12 16:12:07.096251
+432,OPP-4432,None,Contacted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-13 16:12:07.096251
+433,OPP-4433,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-08 16:12:07.205300
+434,OPP-4434,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-05 16:12:07.206299
+435,OPP-4435,None,Assigned,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-21 16:12:07.206299
+436,OPP-4436,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-20 16:12:07.285136
+437,OPP-4437,None,Assigned,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-19 16:12:07.285136
+438,OPP-4438,None,Detected,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-10 16:12:07.285136
+439,OPP-4439,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-01 16:12:07.372546
+440,OPP-4440,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-31 16:12:07.373541
+441,OPP-4441,None,Proposal Sent,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-03 16:12:07.373541
+442,OPP-4442,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-19 16:12:07.461327
+443,OPP-4443,None,Negotiation,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-03 16:12:07.462220
+444,OPP-4444,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-09 16:12:07.462220
+445,OPP-4445,None,Accepted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-11-11 16:12:07.538264
+446,OPP-4446,None,Detected,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-04 16:12:07.538264
+447,OPP-4447,None,Accepted,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-11-21 16:12:07.538264
+448,OPP-4448,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-21 16:12:07.605115
+449,OPP-4449,None,Contacted,AI Recommendation Pipeline,Automated detection and baseline routing based on customer historical affinity,2026-10-24 16:12:07.606625
+450,OPP-4450,None,Proposal Sent,AI Solution Packager,Multi-division bundle rule matched for enterprise customer,2026-10-29 16:12:07.606625
+451,OPP-4451,None,Assigned,Sales Intelligence Engine,Direct opportunity creation from AI recommendation,2026-11-30 16:43:03.486072
+452,OPP-4451,Assigned,Negotiation,Vikram Malhotra (Lead Sales Rep),Met with customer Chief Technology Officer. Proposal reviewed and technical architecture validated. Final commercial sign-off scheduled.,2026-11-30 16:43:03.514654
+453,OPP-4452,None,Assigned,Sales Intelligence Engine,Direct opportunity creation from AI recommendation,2026-11-30 16:45:44.658395
+454,OPP-4452,Assigned,Negotiation,Vikram Malhotra (Lead Sales Rep),Met with customer Chief Technology Officer. Proposal reviewed and technical architecture validated. Final commercial sign-off scheduled.,2026-11-30 16:45:44.704272

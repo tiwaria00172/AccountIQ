@@ -1,0 +1,453 @@
+﻿assignment_id,opportunity_id,customer_id,customer_name,assigned_rep_id,assigned_rep_name,assigned_division_id,division_name,recommendation_type,priority,opportunity_status,estimated_value,assigned_at
+OPP-4001,OPP-4001,CUST-1001,Metropolis Global Infotech,rep_uc_01,Sanjay Verma,div_soft_serv,Software & Services,Upsell,High,Accepted,480000.0,2026-10-19 16:11:54.404171
+OPP-4002,OPP-4002,CUST-1001,Metropolis Global Infotech,rep_uc_01,Sanjay Verma,div_soft_serv,Software & Services,Upsell,High,Detected,525000.0,2026-11-22 16:11:54.405174
+OPP-4003,OPP-4003,CUST-1001,Metropolis Global Infotech,rep_uc_01,Sanjay Verma,div_unif_comm,Unified Communications,Integrated Solution,High,Accepted,423000.0,2026-11-17 16:11:54.405174
+OPP-4004,OPP-4004,CUST-1002,Reliance Healthcare Systems,rep_ss_02,Divya Nair,div_soft_serv,Software & Services,Upsell,High,Won,1520000.0,2026-11-22 16:11:54.433055
+OPP-4005,OPP-4005,CUST-1002,Reliance Healthcare Systems,rep_ss_02,Divya Nair,div_cyber_sec,Cybersecurity,Upsell,High,Detected,1140000.0,2026-10-23 16:11:54.433055
+OPP-4006,OPP-4006,CUST-1002,Reliance Healthcare Systems,rep_ss_02,Divya Nair,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Detected,2421000.0,2026-11-01 16:11:54.434057
+OPP-4007,OPP-4007,CUST-1003,Pinnacle Capital Advisors,rep_cdc_01,Amitabh Sen,div_net_infra,Networking & Infrastructure,Upsell,High,Detected,950000.0,2026-11-05 16:11:54.479545
+OPP-4008,OPP-4008,CUST-1003,Pinnacle Capital Advisors,rep_cdc_01,Amitabh Sen,div_net_infra,Networking & Infrastructure,Upsell,High,Accepted,90000.0,2026-10-29 16:11:54.479545
+OPP-4009,OPP-4009,CUST-1003,Pinnacle Capital Advisors,rep_cdc_01,Amitabh Sen,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1098000.0,2026-10-21 16:11:54.480525
+OPP-4010,OPP-4010,CUST-1004,Paramount Solutions Pvt Ltd,rep_cs_02,Sneha Iyer,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Assigned,870000.0,2026-10-31 16:11:54.512000
+OPP-4011,OPP-4011,CUST-1004,Paramount Solutions Pvt Ltd,rep_cs_02,Sneha Iyer,div_net_infra,Networking & Infrastructure,Upsell,High,Accepted,90000.0,2026-11-11 16:11:54.512000
+OPP-4012,OPP-4012,CUST-1004,Paramount Solutions Pvt Ltd,rep_cs_02,Sneha Iyer,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Detected,2421000.0,2026-11-17 16:11:54.512951
+OPP-4013,OPP-4013,CUST-1005,Synergy Healthcare Systems,rep_cdc_02,Neha Joshi,div_ent_comp,Enterprise Computing,Upsell,High,Detected,840000.0,2026-10-04 16:11:54.560396
+OPP-4014,OPP-4014,CUST-1005,Synergy Healthcare Systems,rep_cdc_02,Neha Joshi,div_cyber_sec,Cybersecurity,Cross-sell,Medium,Assigned,540000.0,2026-10-03 16:11:54.564395
+OPP-4015,OPP-4015,CUST-1005,Synergy Healthcare Systems,rep_cdc_02,Neha Joshi,div_cyber_sec,Cybersecurity,Integrated Solution,High,Detected,1098000.0,2026-11-21 16:11:54.564395
+OPP-4016,OPP-4016,CUST-1006,Pinnacle Systems Limited,rep_uc_01,Sanjay Verma,div_ent_comp,Enterprise Computing,Cross-sell,High,Negotiation,840000.0,2026-10-23 16:11:54.654825
+OPP-4017,OPP-4017,CUST-1006,Pinnacle Systems Limited,rep_uc_01,Sanjay Verma,div_ent_comp,Enterprise Computing,Cross-sell,High,Assigned,1450000.0,2026-10-12 16:11:54.654825
+OPP-4018,OPP-4018,CUST-1006,Pinnacle Systems Limited,rep_uc_01,Sanjay Verma,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1098000.0,2026-11-16 16:11:54.654825
+OPP-4019,OPP-4019,CUST-1007,Tata Solutions Pvt Ltd,rep_ss_02,Divya Nair,div_unif_comm,Unified Communications,Upsell,High,Contacted,495000.0,2026-11-21 16:11:54.713523
+OPP-4020,OPP-4020,CUST-1007,Tata Solutions Pvt Ltd,rep_ss_02,Divya Nair,div_unif_comm,Unified Communications,Upsell,High,Assigned,560000.0,2026-10-25 16:11:54.715034
+OPP-4021,OPP-4021,CUST-1007,Tata Solutions Pvt Ltd,rep_ss_02,Divya Nair,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Assigned,2421000.0,2026-11-20 16:11:54.715034
+OPP-4022,OPP-4022,CUST-1008,Indus Engineering Corp,rep_cdc_02,Neha Joshi,div_soft_serv,Software & Services,Upsell,High,Contacted,190000.0,2026-11-03 16:11:54.784859
+OPP-4023,OPP-4023,CUST-1008,Indus Engineering Corp,rep_cdc_02,Neha Joshi,div_unif_comm,Unified Communications,Upsell,High,Proposal Sent,1120000.0,2026-10-20 16:11:54.784859
+OPP-4024,OPP-4024,CUST-1008,Indus Engineering Corp,rep_cdc_02,Neha Joshi,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Detected,2421000.0,2026-10-30 16:11:54.784859
+OPP-4025,OPP-4025,CUST-1009,Sovereign Software Solutions,rep_uc_02,Ananya Pillai,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Detected,1860000.0,2026-11-08 16:11:54.815438
+OPP-4026,OPP-4026,CUST-1009,Sovereign Software Solutions,rep_uc_02,Ananya Pillai,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Detected,2080000.0,2026-11-14 16:11:54.815438
+OPP-4027,OPP-4027,CUST-1009,Sovereign Software Solutions,rep_uc_02,Ananya Pillai,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Proposal Sent,2421000.0,2026-11-13 16:11:54.815438
+OPP-4028,OPP-4028,CUST-1010,Sovereign Engineering Corp,rep_uc_02,Ananya Pillai,div_ent_comp,Enterprise Computing,Upsell,High,Detected,1450000.0,2026-10-04 16:11:54.860502
+OPP-4029,OPP-4029,CUST-1010,Sovereign Engineering Corp,rep_uc_02,Ananya Pillai,div_soft_serv,Software & Services,Upsell,High,Proposal Sent,700000.0,2026-10-09 16:11:54.860502
+OPP-4030,OPP-4030,CUST-1010,Sovereign Engineering Corp,rep_uc_02,Ananya Pillai,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Detected,2421000.0,2026-11-22 16:11:54.860502
+OPP-4031,OPP-4031,CUST-1011,TechNova Engineering Corp,rep_ss_01,Rohan Mehra,div_ent_comp,Enterprise Computing,Cross-sell,High,Detected,3120000.0,2026-10-18 16:11:54.918750
+OPP-4032,OPP-4032,CUST-1011,TechNova Engineering Corp,rep_ss_01,Rohan Mehra,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Proposal Sent,1040000.0,2026-10-25 16:11:54.918750
+OPP-4033,OPP-4033,CUST-1011,TechNova Engineering Corp,rep_ss_01,Rohan Mehra,div_net_infra,Networking & Infrastructure,Integrated Solution,High,Contacted,504000.0,2026-10-16 16:11:54.918750
+OPP-4034,OPP-4034,CUST-1012,AlphaCore Logistics Ltd,rep_cs_01,Arjun Singhania,div_net_infra,Networking & Infrastructure,Cross-sell,High,Detected,950000.0,2026-11-21 16:11:54.982612
+OPP-4035,OPP-4035,CUST-1012,AlphaCore Logistics Ltd,rep_cs_01,Arjun Singhania,div_net_infra,Networking & Infrastructure,Cross-sell,High,Detected,90000.0,2026-11-16 16:11:54.983125
+OPP-4036,OPP-4036,CUST-1012,AlphaCore Logistics Ltd,rep_cs_01,Arjun Singhania,div_cyber_sec,Cybersecurity,Integrated Solution,High,Accepted,1098000.0,2026-11-13 16:11:54.983636
+OPP-4037,OPP-4037,CUST-1013,Zenith Software Solutions,rep_ni_02,Kavita Rao,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Accepted,620000.0,2026-11-14 16:11:55.057616
+OPP-4038,OPP-4038,CUST-1013,Zenith Software Solutions,rep_ni_02,Kavita Rao,div_cloud_dc,Cloud & Data Centre,Cross-sell,Medium,Detected,260000.0,2026-11-06 16:11:55.057616
+OPP-4039,OPP-4039,CUST-1013,Zenith Software Solutions,rep_ni_02,Kavita Rao,div_cyber_sec,Cybersecurity,Integrated Solution,High,Accepted,1098000.0,2026-10-29 16:11:55.057616
+OPP-4040,OPP-4040,CUST-1014,vertex financial services (India),rep_ss_02,Divya Nair,div_cloud_dc,Cloud & Data Centre,Upsell,High,Proposal Sent,1560000.0,2026-10-09 16:11:55.108759
+OPP-4041,OPP-4041,CUST-1014,vertex financial services (India),rep_ss_02,Divya Nair,div_net_infra,Networking & Infrastructure,Cross-sell,High,Accepted,90000.0,2026-11-22 16:11:55.109794
+OPP-4042,OPP-4042,CUST-1014,vertex financial services (India),rep_ss_02,Divya Nair,div_net_infra,Networking & Infrastructure,Integrated Solution,High,Detected,504000.0,2026-10-23 16:11:55.109794
+OPP-4043,OPP-4043,CUST-1015,TechNova Healthcare Systems,rep_ec_02,Pooja Hegde,div_ent_comp,Enterprise Computing,Cross-sell,High,Detected,55000.0,2026-10-01 16:11:55.179040
+OPP-4044,OPP-4044,CUST-1015,TechNova Healthcare Systems,rep_ec_02,Pooja Hegde,div_ent_comp,Enterprise Computing,Cross-sell,High,Assigned,310000.0,2026-10-29 16:11:55.180565
+OPP-4045,OPP-4045,CUST-1015,TechNova Healthcare Systems,rep_ec_02,Pooja Hegde,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1098000.0,2026-10-16 16:11:55.180565
+OPP-4046,OPP-4046,CUST-1016,Reliance Digital Labs,rep_ec_02,Pooja Hegde,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Detected,580000.0,2026-10-05 16:11:55.216326
+OPP-4047,OPP-4047,CUST-1016,Reliance Digital Labs,rep_ec_02,Pooja Hegde,div_net_infra,Networking & Infrastructure,Upsell,High,Assigned,540000.0,2026-10-31 16:11:55.217335
+OPP-4048,OPP-4048,CUST-1016,Reliance Digital Labs,rep_ec_02,Pooja Hegde,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Detected,2421000.0,2026-11-18 16:11:55.217335
+OPP-4049,OPP-4049,CUST-1017,Synergy Global Infotech,rep_ni_02,Kavita Rao,div_ent_comp,Enterprise Computing,Upsell,High,Detected,4350000.0,2026-10-18 16:11:55.254993
+OPP-4050,OPP-4050,CUST-1017,Synergy Global Infotech,rep_ni_02,Kavita Rao,div_cyber_sec,Cybersecurity,Upsell,High,Accepted,1140000.0,2026-10-30 16:11:55.257522
+OPP-4051,OPP-4051,CUST-1017,Synergy Global Infotech,rep_ni_02,Kavita Rao,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Accepted,2421000.0,2026-10-18 16:11:55.258520
+OPP-4052,OPP-4052,CUST-1018,Tata Systems Limited,rep_ec_01,Vikram Malhotra,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Contacted,870000.0,2026-11-23 16:11:55.305680
+OPP-4053,OPP-4053,CUST-1018,Tata Systems Limited,rep_ec_01,Vikram Malhotra,div_net_infra,Networking & Infrastructure,Upsell,High,Assigned,90000.0,2026-10-26 16:11:55.305680
+OPP-4054,OPP-4054,CUST-1018,Tata Systems Limited,rep_ec_01,Vikram Malhotra,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Assigned,2421000.0,2026-11-26 16:11:55.306678
+OPP-4055,OPP-4055,CUST-1019,Sterling Consulting Group,rep_cdc_02,Neha Joshi,div_soft_serv,Software & Services,Upsell,High,Assigned,760000.0,2026-10-20 16:11:55.369078
+OPP-4056,OPP-4056,CUST-1019,Sterling Consulting Group,rep_cdc_02,Neha Joshi,div_ent_comp,Enterprise Computing,Upsell,High,Contacted,420000.0,2026-10-03 16:11:55.370075
+OPP-4057,OPP-4057,CUST-1019,Sterling Consulting Group,rep_cdc_02,Neha Joshi,div_unif_comm,Unified Communications,Integrated Solution,High,Contacted,423000.0,2026-10-23 16:11:55.370075
+OPP-4058,OPP-4058,CUST-1020,Indus Financial Services,rep_ec_02,Pooja Hegde,div_soft_serv,Software & Services,Upsell,High,Proposal Sent,220000.0,2026-10-23 16:11:55.401746
+OPP-4059,OPP-4059,CUST-1020,Indus Financial Services,rep_ec_02,Pooja Hegde,div_net_infra,Networking & Infrastructure,Cross-sell,High,Proposal Sent,90000.0,2026-11-25 16:11:55.401746
+OPP-4060,OPP-4060,CUST-1020,Indus Financial Services,rep_ec_02,Pooja Hegde,div_unif_comm,Unified Communications,Integrated Solution,High,Contacted,423000.0,2026-11-01 16:11:55.401746
+OPP-4061,OPP-4061,CUST-1021,Vertex Industries Ltd,rep_uc_01,Sanjay Verma,div_ent_comp,Enterprise Computing,Upsell,High,Accepted,1450000.0,2026-11-24 16:11:55.457174
+OPP-4062,OPP-4062,CUST-1021,Vertex Industries Ltd,rep_uc_01,Sanjay Verma,div_cyber_sec,Cybersecurity,Upsell,High,Won,360000.0,2026-10-27 16:11:55.458177
+OPP-4063,OPP-4063,CUST-1021,Vertex Industries Ltd,rep_uc_01,Sanjay Verma,div_unif_comm,Unified Communications,Integrated Solution,High,Detected,423000.0,2026-10-16 16:11:55.458177
+OPP-4064,OPP-4064,CUST-1022,Quantum Solutions Pvt Ltd,rep_cs_01,Arjun Singhania,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Proposal Sent,2480000.0,2026-10-28 16:11:55.508530
+OPP-4065,OPP-4065,CUST-1022,Quantum Solutions Pvt Ltd,rep_cs_01,Arjun Singhania,div_net_infra,Networking & Infrastructure,Cross-sell,High,Detected,180000.0,2026-11-21 16:11:55.508530
+OPP-4066,OPP-4066,CUST-1022,Quantum Solutions Pvt Ltd,rep_cs_01,Arjun Singhania,div_unif_comm,Unified Communications,Integrated Solution,High,Contacted,423000.0,2026-11-02 16:11:55.508530
+OPP-4067,OPP-4067,CUST-1023,Crestview Digital Labs,rep_ss_01,Rohan Mehra,div_cloud_dc,Cloud & Data Centre,Upsell,High,Detected,1920000.0,2026-10-25 16:11:55.554331
+OPP-4068,OPP-4068,CUST-1023,Crestview Digital Labs,rep_ss_01,Rohan Mehra,div_cloud_dc,Cloud & Data Centre,Upsell,High,Assigned,1240000.0,2026-11-01 16:11:55.554331
+OPP-4069,OPP-4069,CUST-1023,Crestview Digital Labs,rep_ss_01,Rohan Mehra,div_cyber_sec,Cybersecurity,Integrated Solution,Medium,Assigned,1026000.0,2026-11-20 16:11:55.555347
+OPP-4070,OPP-4070,CUST-1024,Indus Networks,rep_ss_02,Divya Nair,div_cyber_sec,Cybersecurity,Upsell,High,Negotiation,760000.0,2026-11-18 16:11:55.596626
+OPP-4071,OPP-4071,CUST-1024,Indus Networks,rep_ss_02,Divya Nair,div_cyber_sec,Cybersecurity,Upsell,High,Detected,560000.0,2026-10-19 16:11:55.596626
+OPP-4072,OPP-4072,CUST-1024,Indus Networks,rep_ss_02,Divya Nair,div_cloud_dc,Cloud & Data Centre,Integrated Solution,Medium,Assigned,2421000.0,2026-11-07 16:11:55.597250
+OPP-4073,OPP-4073,CUST-1025,Synergy Enterprises,rep_ni_02,Kavita Rao,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Proposal Sent,1860000.0,2026-10-24 16:11:55.647487
+OPP-4074,OPP-4074,CUST-1025,Synergy Enterprises,rep_ni_02,Kavita Rao,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Assigned,1560000.0,2026-11-11 16:11:55.648588
+OPP-4075,OPP-4075,CUST-1025,Synergy Enterprises,rep_ni_02,Kavita Rao,div_cyber_sec,Cybersecurity,Integrated Solution,High,Detected,1026000.0,2026-10-29 16:11:55.648588
+OPP-4076,OPP-4076,CUST-1026,Reliance Engineering Corp,rep_cdc_02,Neha Joshi,div_net_infra,Networking & Infrastructure,Upsell,High,Accepted,250000.0,2026-11-10 16:11:55.688815
+OPP-4077,OPP-4077,CUST-1026,Reliance Engineering Corp,rep_cdc_02,Neha Joshi,div_unif_comm,Unified Communications,Upsell,High,Detected,380000.0,2026-11-23 16:11:55.688815
+OPP-4078,OPP-4078,CUST-1026,Reliance Engineering Corp,rep_cdc_02,Neha Joshi,div_cyber_sec,Cybersecurity,Integrated Solution,High,Accepted,1026000.0,2026-10-18 16:11:55.688815
+OPP-4079,OPP-4079,CUST-1027,metropolis engineering corp (India),rep_ec_01,Vikram Malhotra,div_ent_comp,Enterprise Computing,Upsell,High,Accepted,420000.0,2026-10-11 16:11:55.761010
+OPP-4080,OPP-4080,CUST-1027,metropolis engineering corp (India),rep_ec_01,Vikram Malhotra,div_ent_comp,Enterprise Computing,Cross-sell,High,Contacted,780000.0,2026-10-05 16:11:55.762015
+OPP-4081,OPP-4081,CUST-1027,metropolis engineering corp (India),rep_ec_01,Vikram Malhotra,div_cyber_sec,Cybersecurity,Integrated Solution,High,Accepted,1098000.0,2026-11-27 16:11:55.762015
+OPP-4082,OPP-4082,CUST-1028,OmniSys Solutions Pvt Ltd,rep_ec_02,Pooja Hegde,div_net_infra,Networking & Infrastructure,Upsell,High,Assigned,950000.0,2026-11-13 16:11:55.827538
+OPP-4083,OPP-4083,CUST-1028,OmniSys Solutions Pvt Ltd,rep_ec_02,Pooja Hegde,div_net_infra,Networking & Infrastructure,Upsell,High,Detected,152000.0,2026-11-01 16:11:55.828539
+OPP-4084,OPP-4084,CUST-1028,OmniSys Solutions Pvt Ltd,rep_ec_02,Pooja Hegde,div_cyber_sec,Cybersecurity,Integrated Solution,High,Detected,1098000.0,2026-10-16 16:11:55.828539
+OPP-4085,OPP-4085,CUST-1029,BlueStar Capital Advisors,rep_ec_01,Vikram Malhotra,div_ent_comp,Enterprise Computing,Cross-sell,High,Assigned,3120000.0,2026-11-07 16:11:55.863399
+OPP-4086,OPP-4086,CUST-1029,BlueStar Capital Advisors,rep_ec_01,Vikram Malhotra,div_cyber_sec,Cybersecurity,Cross-sell,High,Assigned,540000.0,2026-10-23 16:11:55.864409
+OPP-4087,OPP-4087,CUST-1029,BlueStar Capital Advisors,rep_ec_01,Vikram Malhotra,div_cyber_sec,Cybersecurity,Integrated Solution,High,Detected,1026000.0,2026-11-20 16:11:55.864409
+OPP-4088,OPP-4088,CUST-1030,Paramount Healthcare Systems,rep_ec_02,Pooja Hegde,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Proposal Sent,960000.0,2026-10-10 16:11:55.925336
+OPP-4089,OPP-4089,CUST-1030,Paramount Healthcare Systems,rep_ec_02,Pooja Hegde,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Assigned,2080000.0,2026-11-16 16:11:55.926335
+OPP-4090,OPP-4090,CUST-1030,Paramount Healthcare Systems,rep_ec_02,Pooja Hegde,div_net_infra,Networking & Infrastructure,Integrated Solution,High,Contacted,504000.0,2026-10-23 16:11:55.926850
+OPP-4091,OPP-4091,CUST-1031,BlueStar Enterprises,rep_cs_01,Arjun Singhania,div_unif_comm,Unified Communications,Upsell,High,Accepted,37000.0,2026-11-04 16:11:56.021208
+OPP-4092,OPP-4092,CUST-1031,BlueStar Enterprises,rep_cs_01,Arjun Singhania,div_unif_comm,Unified Communications,Upsell,High,Contacted,330000.0,2026-11-15 16:11:56.022226
+OPP-4093,OPP-4093,CUST-1031,BlueStar Enterprises,rep_cs_01,Arjun Singhania,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Detected,2421000.0,2026-10-20 16:11:56.022226
+OPP-4094,OPP-4094,CUST-1032,Crestview Logistics Ltd,rep_cs_01,Arjun Singhania,div_cyber_sec,Cybersecurity,Upsell,High,Contacted,1140000.0,2026-11-12 16:11:56.084815
+OPP-4095,OPP-4095,CUST-1032,Crestview Logistics Ltd,rep_cs_01,Arjun Singhania,div_cyber_sec,Cybersecurity,Upsell,High,Detected,660000.0,2026-10-06 16:11:56.084815
+OPP-4096,OPP-4096,CUST-1032,Crestview Logistics Ltd,rep_cs_01,Arjun Singhania,div_net_infra,Networking & Infrastructure,Integrated Solution,High,Assigned,504000.0,2026-11-13 16:11:56.086425
+OPP-4097,OPP-4097,CUST-1033,Vanguard Global Infotech,rep_ss_01,Rohan Mehra,div_cyber_sec,Cybersecurity,Cross-sell,High,Accepted,720000.0,2026-11-12 16:11:56.180680
+OPP-4098,OPP-4098,CUST-1033,Vanguard Global Infotech,rep_ss_01,Rohan Mehra,div_cyber_sec,Cybersecurity,Cross-sell,High,Accepted,110000.0,2026-11-13 16:11:56.180680
+OPP-4099,OPP-4099,CUST-1033,Vanguard Global Infotech,rep_ss_01,Rohan Mehra,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Contacted,2421000.0,2026-10-21 16:11:56.180680
+OPP-4100,OPP-4100,CUST-1034,AlphaCore Logistics Ltd #34,rep_uc_02,Ananya Pillai,div_ent_comp,Enterprise Computing,Upsell,High,Accepted,5800000.0,2026-11-18 16:11:56.296334
+OPP-4101,OPP-4101,CUST-1034,AlphaCore Logistics Ltd #34,rep_uc_02,Ananya Pillai,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Detected,1860000.0,2026-10-10 16:11:56.296962
+OPP-4102,OPP-4102,CUST-1034,AlphaCore Logistics Ltd #34,rep_uc_02,Ananya Pillai,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Proposal Sent,2421000.0,2026-11-15 16:11:56.297969
+OPP-4103,OPP-4103,CUST-1035,Synergy Industries Ltd,rep_ni_02,Kavita Rao,div_cloud_dc,Cloud & Data Centre,Upsell,High,Contacted,1040000.0,2026-11-04 16:11:56.425179
+OPP-4104,OPP-4104,CUST-1035,Synergy Industries Ltd,rep_ni_02,Kavita Rao,div_net_infra,Networking & Infrastructure,Cross-sell,High,Assigned,180000.0,2026-10-18 16:11:56.425179
+OPP-4105,OPP-4105,CUST-1035,Synergy Industries Ltd,rep_ni_02,Kavita Rao,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Detected,2421000.0,2026-10-30 16:11:56.425179
+OPP-4106,OPP-4106,CUST-1036,Prism Biotech Corp,rep_cs_02,Sneha Iyer,div_cyber_sec,Cybersecurity,Cross-sell,Medium,Proposal Sent,640000.0,2026-11-01 16:11:56.539347
+OPP-4107,OPP-4107,CUST-1036,Prism Biotech Corp,rep_cs_02,Sneha Iyer,div_ent_comp,Enterprise Computing,Cross-sell,Medium,Proposal Sent,2900000.0,2026-10-19 16:11:56.540344
+OPP-4108,OPP-4108,CUST-1036,Prism Biotech Corp,rep_cs_02,Sneha Iyer,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Assigned,2421000.0,2026-10-23 16:11:56.540344
+OPP-4109,OPP-4109,CUST-1037,Synergy Enterprises #37,rep_cdc_01,Amitabh Sen,div_unif_comm,Unified Communications,Upsell,Medium,Assigned,95000.0,2026-11-23 16:11:56.667555
+OPP-4110,OPP-4110,CUST-1037,Synergy Enterprises #37,rep_cdc_01,Amitabh Sen,div_ent_comp,Enterprise Computing,Upsell,Medium,Accepted,85000.0,2026-10-25 16:11:56.667555
+OPP-4111,OPP-4111,CUST-1037,Synergy Enterprises #37,rep_cdc_01,Amitabh Sen,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1098000.0,2026-11-22 16:11:56.668649
+OPP-4112,OPP-4112,CUST-1038,Pinnacle Consulting Group,rep_ec_02,Pooja Hegde,div_net_infra,Networking & Infrastructure,Upsell,Medium,Detected,950000.0,2026-11-24 16:11:56.750172
+OPP-4113,OPP-4113,CUST-1038,Pinnacle Consulting Group,rep_ec_02,Pooja Hegde,div_cloud_dc,Cloud & Data Centre,Cross-sell,Medium,Contacted,870000.0,2026-10-07 16:11:56.750172
+OPP-4114,OPP-4114,CUST-1038,Pinnacle Consulting Group,rep_ec_02,Pooja Hegde,div_cyber_sec,Cybersecurity,Integrated Solution,Medium,Accepted,1098000.0,2026-10-28 16:11:56.750172
+OPP-4115,OPP-4115,CUST-1039,Prism Solutions Pvt Ltd,rep_ss_02,Divya Nair,div_ent_comp,Enterprise Computing,Upsell,High,Accepted,620000.0,2026-10-17 16:11:56.855432
+OPP-4116,OPP-4116,CUST-1039,Prism Solutions Pvt Ltd,rep_ss_02,Divya Nair,div_unif_comm,Unified Communications,Upsell,High,Negotiation,330000.0,2026-10-26 16:11:56.856438
+OPP-4117,OPP-4117,CUST-1039,Prism Solutions Pvt Ltd,rep_ss_02,Divya Nair,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Contacted,2421000.0,2026-10-27 16:11:56.856438
+OPP-4118,OPP-4118,CUST-1040,Vanguard Biotech Corp,rep_cs_02,Sneha Iyer,div_cyber_sec,Cybersecurity,Cross-sell,High,Detected,360000.0,2026-10-14 16:11:56.965552
+OPP-4119,OPP-4119,CUST-1040,Vanguard Biotech Corp,rep_cs_02,Sneha Iyer,div_cyber_sec,Cybersecurity,Cross-sell,High,Contacted,220000.0,2026-11-03 16:11:56.965552
+OPP-4120,OPP-4120,CUST-1040,Vanguard Biotech Corp,rep_cs_02,Sneha Iyer,div_unif_comm,Unified Communications,Integrated Solution,High,Proposal Sent,423000.0,2026-11-03 16:11:56.966555
+OPP-4121,OPP-4121,CUST-1041,Pinnacle Enterprises,rep_ni_01,Rahul Deshmukh,div_net_infra,Networking & Infrastructure,Cross-sell,High,Accepted,540000.0,2026-10-27 16:11:57.081294
+OPP-4122,OPP-4122,CUST-1041,Pinnacle Enterprises,rep_ni_01,Rahul Deshmukh,div_net_infra,Networking & Infrastructure,Cross-sell,High,Negotiation,720000.0,2026-10-03 16:11:57.081294
+OPP-4123,OPP-4123,CUST-1041,Pinnacle Enterprises,rep_ni_01,Rahul Deshmukh,div_cyber_sec,Cybersecurity,Integrated Solution,High,Detected,1098000.0,2026-11-16 16:11:57.082215
+OPP-4124,OPP-4124,CUST-1042,Zenith Capital Advisors,rep_cdc_02,Neha Joshi,div_cyber_sec,Cybersecurity,Cross-sell,High,Proposal Sent,540000.0,2026-10-02 16:11:57.189364
+OPP-4125,OPP-4125,CUST-1042,Zenith Capital Advisors,rep_cdc_02,Neha Joshi,div_cyber_sec,Cybersecurity,Cross-sell,High,Detected,330000.0,2026-11-11 16:11:57.189364
+OPP-4126,OPP-4126,CUST-1042,Zenith Capital Advisors,rep_cdc_02,Neha Joshi,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1098000.0,2026-11-10 16:11:57.191292
+OPP-4127,OPP-4127,CUST-1043,sterling consulting group #43 (India),rep_cdc_01,Amitabh Sen,div_net_infra,Networking & Infrastructure,Upsell,High,Accepted,76000.0,2026-10-28 16:11:57.287009
+OPP-4128,OPP-4128,CUST-1043,sterling consulting group #43 (India),rep_cdc_01,Amitabh Sen,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Contacted,870000.0,2026-10-27 16:11:57.288023
+OPP-4129,OPP-4129,CUST-1043,sterling consulting group #43 (India),rep_cdc_01,Amitabh Sen,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1098000.0,2026-10-31 16:11:57.289037
+OPP-4130,OPP-4130,CUST-1044,TechNova Consulting Group,rep_ss_01,Rohan Mehra,div_net_infra,Networking & Infrastructure,Upsell,High,Contacted,135000.0,2026-10-28 16:11:57.381183
+OPP-4131,OPP-4131,CUST-1044,TechNova Consulting Group,rep_ss_01,Rohan Mehra,div_unif_comm,Unified Communications,Upsell,High,Negotiation,560000.0,2026-10-19 16:11:57.382183
+OPP-4132,OPP-4132,CUST-1044,TechNova Consulting Group,rep_ss_01,Rohan Mehra,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Detected,2421000.0,2026-10-28 16:11:57.382183
+OPP-4133,OPP-4133,CUST-1045,Zenith Capital Advisors #45,rep_ni_02,Kavita Rao,div_cyber_sec,Cybersecurity,Upsell,High,Detected,660000.0,2026-11-17 16:11:57.495106
+OPP-4134,OPP-4134,CUST-1045,Zenith Capital Advisors #45,rep_ni_02,Kavita Rao,div_cyber_sec,Cybersecurity,Upsell,High,Contacted,280000.0,2026-11-12 16:11:57.496634
+OPP-4135,OPP-4135,CUST-1045,Zenith Capital Advisors #45,rep_ni_02,Kavita Rao,div_unif_comm,Unified Communications,Integrated Solution,High,Accepted,423000.0,2026-11-26 16:11:57.496634
+OPP-4136,OPP-4136,CUST-1046,Maxima Capital Advisors,rep_cs_01,Arjun Singhania,div_cloud_dc,Cloud & Data Centre,Upsell,High,Accepted,620000.0,2026-11-12 16:11:57.584893
+OPP-4137,OPP-4137,CUST-1046,Maxima Capital Advisors,rep_cs_01,Arjun Singhania,div_net_infra,Networking & Infrastructure,Cross-sell,High,Detected,45000.0,2026-10-09 16:11:57.586424
+OPP-4138,OPP-4138,CUST-1046,Maxima Capital Advisors,rep_cs_01,Arjun Singhania,div_net_infra,Networking & Infrastructure,Integrated Solution,Medium,Accepted,504000.0,2026-10-26 16:11:57.587438
+OPP-4139,OPP-4139,CUST-1047,Equinox Technologies,rep_cdc_01,Amitabh Sen,div_ent_comp,Enterprise Computing,Upsell,High,Assigned,620000.0,2026-10-01 16:11:57.695758
+OPP-4140,OPP-4140,CUST-1047,Equinox Technologies,rep_cdc_01,Amitabh Sen,div_net_infra,Networking & Infrastructure,Upsell,High,Contacted,180000.0,2026-10-17 16:11:57.696757
+OPP-4141,OPP-4141,CUST-1047,Equinox Technologies,rep_cdc_01,Amitabh Sen,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Detected,2421000.0,2026-11-01 16:11:57.697880
+OPP-4142,OPP-4142,CUST-1048,Equinox Networks,rep_ec_01,Vikram Malhotra,div_ent_comp,Enterprise Computing,Cross-sell,High,Detected,2340000.0,2026-11-17 16:11:57.822774
+OPP-4143,OPP-4143,CUST-1048,Equinox Networks,rep_ec_01,Vikram Malhotra,div_soft_serv,Software & Services,Upsell,High,Proposal Sent,220000.0,2026-11-06 16:11:57.823770
+OPP-4144,OPP-4144,CUST-1048,Equinox Networks,rep_ec_01,Vikram Malhotra,div_unif_comm,Unified Communications,Integrated Solution,High,Assigned,423000.0,2026-11-21 16:11:57.824769
+OPP-4145,OPP-4145,CUST-1049,Crestview Financial Services,rep_ss_01,Rohan Mehra,div_cyber_sec,Cybersecurity,Cross-sell,High,Assigned,360000.0,2026-10-22 16:11:57.941362
+OPP-4146,OPP-4146,CUST-1049,Crestview Financial Services,rep_ss_01,Rohan Mehra,div_cyber_sec,Cybersecurity,Cross-sell,High,Assigned,760000.0,2026-10-26 16:11:57.942362
+OPP-4147,OPP-4147,CUST-1049,Crestview Financial Services,rep_ss_01,Rohan Mehra,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1098000.0,2026-11-24 16:11:57.942362
+OPP-4148,OPP-4148,CUST-1050,BlueStar Capital Advisors #50,rep_cdc_02,Neha Joshi,div_ent_comp,Enterprise Computing,Upsell,High,Accepted,220000.0,2026-11-17 16:11:58.049928
+OPP-4149,OPP-4149,CUST-1050,BlueStar Capital Advisors #50,rep_cdc_02,Neha Joshi,div_net_infra,Networking & Infrastructure,Upsell,High,Contacted,2850000.0,2026-11-18 16:11:58.049928
+OPP-4150,OPP-4150,CUST-1050,BlueStar Capital Advisors #50,rep_cdc_02,Neha Joshi,div_cyber_sec,Cybersecurity,Integrated Solution,High,Accepted,1098000.0,2026-11-18 16:11:58.049928
+OPP-4151,OPP-4151,CUST-1051,Pinnacle Digital Labs,rep_ss_02,Divya Nair,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Contacted,520000.0,2026-10-01 16:11:58.142191
+OPP-4152,OPP-4152,CUST-1051,Pinnacle Digital Labs,rep_ss_02,Divya Nair,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Assigned,2480000.0,2026-10-24 16:11:58.142191
+OPP-4153,OPP-4153,CUST-1051,Pinnacle Digital Labs,rep_ss_02,Divya Nair,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Detected,2421000.0,2026-11-15 16:11:58.143207
+OPP-4154,OPP-4154,CUST-1052,InfoSpectra Healthcare Systems,rep_ss_02,Divya Nair,div_ent_comp,Enterprise Computing,Upsell,High,Accepted,1680000.0,2026-11-03 16:11:58.245289
+OPP-4155,OPP-4155,CUST-1052,InfoSpectra Healthcare Systems,rep_ss_02,Divya Nair,div_cyber_sec,Cybersecurity,Upsell,High,Detected,760000.0,2026-10-05 16:11:58.245803
+OPP-4156,OPP-4156,CUST-1052,InfoSpectra Healthcare Systems,rep_ss_02,Divya Nair,div_cyber_sec,Cybersecurity,Integrated Solution,High,Detected,1026000.0,2026-10-31 16:11:58.246360
+OPP-4157,OPP-4157,CUST-1053,Kalyani Software Solutions,rep_ss_02,Divya Nair,div_net_infra,Networking & Infrastructure,Upsell,High,Assigned,180000.0,2026-11-06 16:11:58.329994
+OPP-4158,OPP-4158,CUST-1053,Kalyani Software Solutions,rep_ss_02,Divya Nair,div_net_infra,Networking & Infrastructure,Upsell,High,Won,960000.0,2026-10-29 16:11:58.331022
+OPP-4159,OPP-4159,CUST-1053,Kalyani Software Solutions,rep_ss_02,Divya Nair,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1098000.0,2026-10-16 16:11:58.331537
+OPP-4160,OPP-4160,CUST-1054,Zenith Healthcare Systems,rep_uc_02,Ananya Pillai,div_cyber_sec,Cybersecurity,Cross-sell,High,Proposal Sent,180000.0,2026-10-14 16:11:58.439137
+OPP-4161,OPP-4161,CUST-1054,Zenith Healthcare Systems,rep_uc_02,Ananya Pillai,div_cyber_sec,Cybersecurity,Cross-sell,High,Won,110000.0,2026-10-07 16:11:58.439137
+OPP-4162,OPP-4162,CUST-1054,Zenith Healthcare Systems,rep_uc_02,Ananya Pillai,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Assigned,2421000.0,2026-11-21 16:11:58.439137
+OPP-4163,OPP-4163,CUST-1055,Tata Consulting Group,rep_ss_02,Divya Nair,div_net_infra,Networking & Infrastructure,Upsell,High,Contacted,240000.0,2026-11-17 16:11:58.538374
+OPP-4164,OPP-4164,CUST-1055,Tata Consulting Group,rep_ss_02,Divya Nair,div_net_infra,Networking & Infrastructure,Upsell,High,Detected,45000.0,2026-11-19 16:11:58.539395
+OPP-4165,OPP-4165,CUST-1055,Tata Consulting Group,rep_ss_02,Divya Nair,div_cloud_dc,Cloud & Data Centre,Integrated Solution,Medium,Assigned,2421000.0,2026-11-13 16:11:58.539395
+OPP-4166,OPP-4166,CUST-1056,BlueStar Biotech Corp,rep_cs_01,Arjun Singhania,div_ent_comp,Enterprise Computing,Cross-sell,High,Proposal Sent,1680000.0,2026-11-15 16:11:58.633394
+OPP-4167,OPP-4167,CUST-1056,BlueStar Biotech Corp,rep_cs_01,Arjun Singhania,div_ent_comp,Enterprise Computing,Cross-sell,High,Accepted,1450000.0,2026-10-28 16:11:58.633394
+OPP-4168,OPP-4168,CUST-1056,BlueStar Biotech Corp,rep_cs_01,Arjun Singhania,div_cyber_sec,Cybersecurity,Integrated Solution,High,Accepted,1098000.0,2026-11-17 16:11:58.634382
+OPP-4169,OPP-4169,CUST-1057,Reliance Financial Services,rep_ec_01,Vikram Malhotra,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Proposal Sent,580000.0,2026-10-12 16:11:58.730105
+OPP-4170,OPP-4170,CUST-1057,Reliance Financial Services,rep_ec_01,Vikram Malhotra,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Detected,260000.0,2026-11-15 16:11:58.730105
+OPP-4171,OPP-4171,CUST-1057,Reliance Financial Services,rep_ec_01,Vikram Malhotra,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1026000.0,2026-11-20 16:11:58.730105
+OPP-4172,OPP-4172,CUST-1058,TechNova Digital Labs,rep_ni_02,Kavita Rao,div_cloud_dc,Cloud & Data Centre,Upsell,High,Assigned,2480000.0,2026-11-22 16:11:58.809609
+OPP-4173,OPP-4173,CUST-1058,TechNova Digital Labs,rep_ni_02,Kavita Rao,div_net_infra,Networking & Infrastructure,Cross-sell,High,Proposal Sent,180000.0,2026-10-16 16:11:58.812606
+OPP-4174,OPP-4174,CUST-1058,TechNova Digital Labs,rep_ni_02,Kavita Rao,div_net_infra,Networking & Infrastructure,Integrated Solution,High,Assigned,504000.0,2026-11-16 16:11:58.813605
+OPP-4175,OPP-4175,CUST-1059,Nexus Software Solutions,rep_cdc_01,Amitabh Sen,div_net_infra,Networking & Infrastructure,Upsell,High,Contacted,45000.0,2026-10-10 16:11:58.912583
+OPP-4176,OPP-4176,CUST-1059,Nexus Software Solutions,rep_cdc_01,Amitabh Sen,div_net_infra,Networking & Infrastructure,Upsell,High,Contacted,540000.0,2026-11-09 16:11:58.912583
+OPP-4177,OPP-4177,CUST-1059,Nexus Software Solutions,rep_cdc_01,Amitabh Sen,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1098000.0,2026-10-30 16:11:58.913583
+OPP-4178,OPP-4178,CUST-1060,Quantum Solutions Pvt Ltd #60,rep_ni_01,Rahul Deshmukh,div_cyber_sec,Cybersecurity,Upsell,High,Won,440000.0,2026-11-18 16:11:58.985283
+OPP-4179,OPP-4179,CUST-1060,Quantum Solutions Pvt Ltd #60,rep_ni_01,Rahul Deshmukh,div_ent_comp,Enterprise Computing,Cross-sell,High,Detected,1560000.0,2026-10-25 16:11:58.985283
+OPP-4180,OPP-4180,CUST-1060,Quantum Solutions Pvt Ltd #60,rep_ni_01,Rahul Deshmukh,div_net_infra,Networking & Infrastructure,Integrated Solution,High,Detected,504000.0,2026-11-14 16:11:58.985283
+OPP-4181,OPP-4181,CUST-1061,Equinox Consulting Group,rep_ss_01,Rohan Mehra,div_net_infra,Networking & Infrastructure,Upsell,High,Assigned,152000.0,2026-10-18 16:11:59.066689
+OPP-4182,OPP-4182,CUST-1061,Equinox Consulting Group,rep_ss_01,Rohan Mehra,div_net_infra,Networking & Infrastructure,Upsell,High,Detected,500000.0,2026-11-01 16:11:59.066689
+OPP-4183,OPP-4183,CUST-1061,Equinox Consulting Group,rep_ss_01,Rohan Mehra,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1098000.0,2026-10-29 16:11:59.067702
+OPP-4184,OPP-4184,CUST-1062,metropolis financial services (India),rep_ni_01,Rahul Deshmukh,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Contacted,480000.0,2026-11-21 16:11:59.158833
+OPP-4185,OPP-4185,CUST-1062,metropolis financial services (India),rep_ni_01,Rahul Deshmukh,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Detected,2080000.0,2026-10-03 16:11:59.159842
+OPP-4186,OPP-4186,CUST-1062,metropolis financial services (India),rep_ni_01,Rahul Deshmukh,div_cyber_sec,Cybersecurity,Integrated Solution,High,Contacted,1098000.0,2026-10-31 16:11:59.159842
+OPP-4187,OPP-4187,CUST-1063,CyberShield Solutions Pvt Ltd,rep_ni_02,Kavita Rao,div_ent_comp,Enterprise Computing,Upsell,High,Accepted,55000.0,2026-10-28 16:11:59.244956
+OPP-4188,OPP-4188,CUST-1063,CyberShield Solutions Pvt Ltd,rep_ni_02,Kavita Rao,div_unif_comm,Unified Communications,Upsell,High,Accepted,280000.0,2026-11-03 16:11:59.244956
+OPP-4189,OPP-4189,CUST-1063,CyberShield Solutions Pvt Ltd,rep_ni_02,Kavita Rao,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Detected,2421000.0,2026-10-25 16:11:59.244956
+OPP-4190,OPP-4190,CUST-1064,Vanguard Global Infotech #64,rep_ni_02,Kavita Rao,div_unif_comm,Unified Communications,Upsell,High,Detected,165000.0,2026-11-24 16:11:59.304783
+OPP-4191,OPP-4191,CUST-1064,Vanguard Global Infotech #64,rep_ni_02,Kavita Rao,div_net_infra,Networking & Infrastructure,Upsell,Medium,Assigned,1900000.0,2026-10-27 16:11:59.304783
+OPP-4192,OPP-4192,CUST-1064,Vanguard Global Infotech #64,rep_ni_02,Kavita Rao,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Assigned,2421000.0,2026-11-27 16:11:59.304783
+OPP-4193,OPP-4193,CUST-1065,Prism Global Infotech,rep_cdc_02,Neha Joshi,div_net_infra,Networking & Infrastructure,Upsell,High,Accepted,2850000.0,2026-11-19 16:11:59.393990
+OPP-4194,OPP-4194,CUST-1065,Prism Global Infotech,rep_cdc_02,Neha Joshi,div_net_infra,Networking & Infrastructure,Upsell,High,Proposal Sent,38000.0,2026-10-26 16:11:59.393990
+OPP-4195,OPP-4195,CUST-1065,Prism Global Infotech,rep_cdc_02,Neha Joshi,div_cyber_sec,Cybersecurity,Integrated Solution,High,Contacted,1098000.0,2026-10-29 16:11:59.394984
+OPP-4196,OPP-4196,CUST-1066,Aegis Logistics Ltd,rep_ec_02,Pooja Hegde,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Proposal Sent,480000.0,2026-11-02 16:11:59.479269
+OPP-4197,OPP-4197,CUST-1066,Aegis Logistics Ltd,rep_ec_02,Pooja Hegde,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Won,2080000.0,2026-11-15 16:11:59.479269
+OPP-4198,OPP-4198,CUST-1066,Aegis Logistics Ltd,rep_ec_02,Pooja Hegde,div_cyber_sec,Cybersecurity,Integrated Solution,High,Contacted,1098000.0,2026-10-18 16:11:59.480269
+OPP-4199,OPP-4199,CUST-1067,Nexus Biotech Corp,rep_cdc_01,Amitabh Sen,div_cloud_dc,Cloud & Data Centre,Upsell,High,Won,520000.0,2026-11-19 16:11:59.553161
+OPP-4200,OPP-4200,CUST-1067,Nexus Biotech Corp,rep_cdc_01,Amitabh Sen,div_cloud_dc,Cloud & Data Centre,Upsell,High,Detected,2480000.0,2026-11-21 16:11:59.553161
+OPP-4201,OPP-4201,CUST-1067,Nexus Biotech Corp,rep_cdc_01,Amitabh Sen,div_net_infra,Networking & Infrastructure,Integrated Solution,High,Proposal Sent,504000.0,2026-11-07 16:11:59.554161
+OPP-4202,OPP-4202,CUST-1068,Synergy Global Infotech #68,rep_cdc_01,Amitabh Sen,div_ent_comp,Enterprise Computing,Cross-sell,High,Contacted,840000.0,2026-11-24 16:11:59.637838
+OPP-4203,OPP-4203,CUST-1068,Synergy Global Infotech #68,rep_cdc_01,Amitabh Sen,div_ent_comp,Enterprise Computing,Cross-sell,High,Accepted,5800000.0,2026-11-18 16:11:59.637838
+OPP-4204,OPP-4204,CUST-1068,Synergy Global Infotech #68,rep_cdc_01,Amitabh Sen,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1098000.0,2026-11-20 16:11:59.638846
+OPP-4205,OPP-4205,CUST-1069,Bharat Consulting Group,rep_ss_02,Divya Nair,div_ent_comp,Enterprise Computing,Cross-sell,High,Won,420000.0,2026-10-30 16:11:59.730591
+OPP-4206,OPP-4206,CUST-1069,Bharat Consulting Group,rep_ss_02,Divya Nair,div_ent_comp,Enterprise Computing,Cross-sell,High,Contacted,1450000.0,2026-10-31 16:11:59.731590
+OPP-4207,OPP-4207,CUST-1069,Bharat Consulting Group,rep_ss_02,Divya Nair,div_cyber_sec,Cybersecurity,Integrated Solution,Medium,Detected,1098000.0,2026-11-13 16:11:59.732599
+OPP-4208,OPP-4208,CUST-1070,Maxima Digital Labs,rep_uc_01,Sanjay Verma,div_soft_serv,Software & Services,Cross-sell,High,Assigned,960000.0,2026-10-20 16:11:59.815447
+OPP-4209,OPP-4209,CUST-1070,Maxima Digital Labs,rep_uc_01,Sanjay Verma,div_soft_serv,Software & Services,Cross-sell,High,Accepted,660000.0,2026-11-07 16:11:59.816467
+OPP-4210,OPP-4210,CUST-1070,Maxima Digital Labs,rep_uc_01,Sanjay Verma,div_unif_comm,Unified Communications,Integrated Solution,Medium,Proposal Sent,423000.0,2026-11-03 16:11:59.816467
+OPP-4211,OPP-4211,CUST-1071,OmniSys Capital Advisors,rep_ec_01,Vikram Malhotra,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Detected,780000.0,2026-10-22 16:11:59.888710
+OPP-4212,OPP-4212,CUST-1071,OmniSys Capital Advisors,rep_ec_01,Vikram Malhotra,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Detected,870000.0,2026-10-16 16:11:59.889702
+OPP-4213,OPP-4213,CUST-1071,OmniSys Capital Advisors,rep_ec_01,Vikram Malhotra,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Detected,2421000.0,2026-11-26 16:11:59.889702
+OPP-4214,OPP-4214,CUST-1072,Pinnacle Engineering Corp,rep_ni_02,Kavita Rao,div_cyber_sec,Cybersecurity,Upsell,High,Detected,540000.0,2026-10-31 16:11:59.954362
+OPP-4215,OPP-4215,CUST-1072,Pinnacle Engineering Corp,rep_ni_02,Kavita Rao,div_cyber_sec,Cybersecurity,Upsell,High,Negotiation,440000.0,2026-10-13 16:11:59.955372
+OPP-4216,OPP-4216,CUST-1072,Pinnacle Engineering Corp,rep_ni_02,Kavita Rao,div_cyber_sec,Cybersecurity,Integrated Solution,High,Detected,1026000.0,2026-11-17 16:11:59.955372
+OPP-4217,OPP-4217,CUST-1073,Sterling Systems Limited,rep_ec_02,Pooja Hegde,div_cloud_dc,Cloud & Data Centre,Upsell,High,Accepted,1560000.0,2026-10-17 16:12:00.046229
+OPP-4218,OPP-4218,CUST-1073,Sterling Systems Limited,rep_ec_02,Pooja Hegde,div_soft_serv,Software & Services,Cross-sell,Medium,Detected,720000.0,2026-11-17 16:12:00.047467
+OPP-4219,OPP-4219,CUST-1073,Sterling Systems Limited,rep_ec_02,Pooja Hegde,div_cyber_sec,Cybersecurity,Integrated Solution,High,Detected,1098000.0,2026-11-17 16:12:00.047467
+OPP-4220,OPP-4220,CUST-1074,Sterling Digital Labs,rep_cdc_02,Neha Joshi,div_net_infra,Networking & Infrastructure,Upsell,High,Assigned,360000.0,2026-11-19 16:12:00.129934
+OPP-4221,OPP-4221,CUST-1074,Sterling Digital Labs,rep_cdc_02,Neha Joshi,div_net_infra,Networking & Infrastructure,Upsell,High,Detected,152000.0,2026-11-15 16:12:00.129934
+OPP-4222,OPP-4222,CUST-1074,Sterling Digital Labs,rep_cdc_02,Neha Joshi,div_cyber_sec,Cybersecurity,Integrated Solution,High,Accepted,1098000.0,2026-11-04 16:12:00.130927
+OPP-4223,OPP-4223,CUST-1075,Quantum Consulting Group,rep_cdc_02,Neha Joshi,div_ent_comp,Enterprise Computing,Cross-sell,High,Assigned,55000.0,2026-11-17 16:12:00.235416
+OPP-4224,OPP-4224,CUST-1075,Quantum Consulting Group,rep_cdc_02,Neha Joshi,div_ent_comp,Enterprise Computing,Cross-sell,High,Assigned,1240000.0,2026-11-15 16:12:00.235416
+OPP-4225,OPP-4225,CUST-1075,Quantum Consulting Group,rep_cdc_02,Neha Joshi,div_cyber_sec,Cybersecurity,Integrated Solution,High,Detected,1098000.0,2026-10-20 16:12:00.236439
+OPP-4226,OPP-4226,CUST-1076,Nexus Solutions Pvt Ltd,rep_cdc_01,Amitabh Sen,div_ent_comp,Enterprise Computing,Upsell,High,Assigned,1680000.0,2026-11-01 16:12:00.312750
+OPP-4227,OPP-4227,CUST-1076,Nexus Solutions Pvt Ltd,rep_cdc_01,Amitabh Sen,div_cyber_sec,Cybersecurity,Cross-sell,High,Accepted,360000.0,2026-11-24 16:12:00.312750
+OPP-4228,OPP-4228,CUST-1076,Nexus Solutions Pvt Ltd,rep_cdc_01,Amitabh Sen,div_cyber_sec,Cybersecurity,Integrated Solution,High,Detected,1098000.0,2026-10-18 16:12:00.313748
+OPP-4229,OPP-4229,CUST-1077,Zenith Software Solutions #77,rep_cs_02,Sneha Iyer,div_cloud_dc,Cloud & Data Centre,Upsell,High,Detected,960000.0,2026-11-15 16:12:00.393325
+OPP-4230,OPP-4230,CUST-1077,Zenith Software Solutions #77,rep_cs_02,Sneha Iyer,div_net_infra,Networking & Infrastructure,Cross-sell,High,Negotiation,180000.0,2026-11-07 16:12:00.394312
+OPP-4231,OPP-4231,CUST-1077,Zenith Software Solutions #77,rep_cs_02,Sneha Iyer,div_cyber_sec,Cybersecurity,Integrated Solution,High,Proposal Sent,1026000.0,2026-11-14 16:12:00.394312
+OPP-4232,OPP-4232,CUST-1078,Sterling Solutions Pvt Ltd,rep_uc_01,Sanjay Verma,div_ent_comp,Enterprise Computing,Upsell,High,Negotiation,420000.0,2026-10-16 16:12:00.480962
+OPP-4233,OPP-4233,CUST-1078,Sterling Solutions Pvt Ltd,rep_uc_01,Sanjay Verma,div_cyber_sec,Cybersecurity,Upsell,High,Assigned,540000.0,2026-10-25 16:12:00.480962
+OPP-4234,OPP-4234,CUST-1078,Sterling Solutions Pvt Ltd,rep_uc_01,Sanjay Verma,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1098000.0,2026-11-14 16:12:00.480962
+OPP-4235,OPP-4235,CUST-1079,Prism Industries Ltd,rep_cs_02,Sneha Iyer,div_soft_serv,Software & Services,Cross-sell,High,Accepted,960000.0,2026-10-21 16:12:00.583954
+OPP-4236,OPP-4236,CUST-1079,Prism Industries Ltd,rep_cs_02,Sneha Iyer,div_soft_serv,Software & Services,Cross-sell,High,Proposal Sent,440000.0,2026-10-29 16:12:00.584974
+OPP-4237,OPP-4237,CUST-1079,Prism Industries Ltd,rep_cs_02,Sneha Iyer,div_cloud_dc,Cloud & Data Centre,Integrated Solution,Medium,Proposal Sent,2421000.0,2026-11-25 16:12:00.586487
+OPP-4238,OPP-4238,CUST-1080,Kalyani Industries Ltd,rep_ss_01,Rohan Mehra,div_cyber_sec,Cybersecurity,Upsell,High,Accepted,720000.0,2026-11-12 16:12:00.667598
+OPP-4239,OPP-4239,CUST-1080,Kalyani Industries Ltd,rep_ss_01,Rohan Mehra,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Assigned,1240000.0,2026-10-25 16:12:00.667598
+OPP-4240,OPP-4240,CUST-1080,Kalyani Industries Ltd,rep_ss_01,Rohan Mehra,div_cyber_sec,Cybersecurity,Integrated Solution,High,Proposal Sent,1026000.0,2026-11-05 16:12:00.667598
+OPP-4241,OPP-4241,CUST-1081,Maxima Technologies,rep_cs_02,Sneha Iyer,div_net_infra,Networking & Infrastructure,Upsell,High,Detected,360000.0,2026-10-13 16:12:00.756471
+OPP-4242,OPP-4242,CUST-1081,Maxima Technologies,rep_cs_02,Sneha Iyer,div_net_infra,Networking & Infrastructure,Upsell,Medium,Detected,500000.0,2026-10-22 16:12:00.756471
+OPP-4243,OPP-4243,CUST-1081,Maxima Technologies,rep_cs_02,Sneha Iyer,div_cyber_sec,Cybersecurity,Integrated Solution,High,Accepted,1098000.0,2026-11-25 16:12:00.756471
+OPP-4244,OPP-4244,CUST-1082,Prism Enterprises,rep_ss_02,Divya Nair,div_net_infra,Networking & Infrastructure,Upsell,High,Accepted,90000.0,2026-10-08 16:12:00.830835
+OPP-4245,OPP-4245,CUST-1082,Prism Enterprises,rep_ss_02,Divya Nair,div_unif_comm,Unified Communications,Upsell,High,Assigned,190000.0,2026-10-06 16:12:00.830835
+OPP-4246,OPP-4246,CUST-1082,Prism Enterprises,rep_ss_02,Divya Nair,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Detected,2421000.0,2026-11-08 16:12:00.831836
+OPP-4247,OPP-4247,CUST-1083,TechNova Consulting Group #83,rep_uc_02,Ananya Pillai,div_cloud_dc,Cloud & Data Centre,Upsell,High,Detected,1040000.0,2026-11-17 16:12:00.914352
+OPP-4248,OPP-4248,CUST-1083,TechNova Consulting Group #83,rep_uc_02,Ananya Pillai,div_cloud_dc,Cloud & Data Centre,Upsell,High,Proposal Sent,1860000.0,2026-11-08 16:12:00.915352
+OPP-4249,OPP-4249,CUST-1083,TechNova Consulting Group #83,rep_uc_02,Ananya Pillai,div_cyber_sec,Cybersecurity,Integrated Solution,High,Proposal Sent,1098000.0,2026-11-23 16:12:00.916352
+OPP-4250,OPP-4250,CUST-1084,AlphaCore Networks,rep_uc_01,Sanjay Verma,div_unif_comm,Unified Communications,Upsell,High,Assigned,380000.0,2026-11-09 16:12:01.001694
+OPP-4251,OPP-4251,CUST-1084,AlphaCore Networks,rep_uc_01,Sanjay Verma,div_ent_comp,Enterprise Computing,Upsell,High,Accepted,85000.0,2026-10-07 16:12:01.001694
+OPP-4252,OPP-4252,CUST-1084,AlphaCore Networks,rep_uc_01,Sanjay Verma,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Assigned,2421000.0,2026-10-29 16:12:01.003695
+OPP-4253,OPP-4253,CUST-1085,Aegis Digital Labs,rep_ni_02,Kavita Rao,div_ent_comp,Enterprise Computing,Upsell,High,Detected,1680000.0,2026-10-16 16:12:01.109303
+OPP-4254,OPP-4254,CUST-1085,Aegis Digital Labs,rep_ni_02,Kavita Rao,div_cyber_sec,Cybersecurity,Upsell,High,Proposal Sent,760000.0,2026-10-13 16:12:01.109303
+OPP-4255,OPP-4255,CUST-1085,Aegis Digital Labs,rep_ni_02,Kavita Rao,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1026000.0,2026-10-25 16:12:01.110302
+OPP-4256,OPP-4256,CUST-1086,Maxima Software Solutions,rep_ni_01,Rahul Deshmukh,div_net_infra,Networking & Infrastructure,Cross-sell,High,Assigned,45000.0,2026-10-02 16:12:01.189338
+OPP-4257,OPP-4257,CUST-1086,Maxima Software Solutions,rep_ni_01,Rahul Deshmukh,div_soft_serv,Software & Services,Upsell,High,Contacted,570000.0,2026-10-14 16:12:01.189338
+OPP-4258,OPP-4258,CUST-1086,Maxima Software Solutions,rep_ni_01,Rahul Deshmukh,div_unif_comm,Unified Communications,Integrated Solution,High,Detected,423000.0,2026-11-19 16:12:01.190314
+OPP-4259,OPP-4259,CUST-1087,Sterling Networks,rep_cs_02,Sneha Iyer,div_cyber_sec,Cybersecurity,Upsell,High,Detected,140000.0,2026-10-13 16:12:01.272037
+OPP-4260,OPP-4260,CUST-1087,Sterling Networks,rep_cs_02,Sneha Iyer,div_ent_comp,Enterprise Computing,Cross-sell,High,Detected,840000.0,2026-10-14 16:12:01.273041
+OPP-4261,OPP-4261,CUST-1087,Sterling Networks,rep_cs_02,Sneha Iyer,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Assigned,2421000.0,2026-11-27 16:12:01.273041
+OPP-4262,OPP-4262,CUST-1088,Bharat Healthcare Systems,rep_ss_01,Rohan Mehra,div_net_infra,Networking & Infrastructure,Upsell,High,Contacted,1900000.0,2026-10-18 16:12:01.369563
+OPP-4263,OPP-4263,CUST-1088,Bharat Healthcare Systems,rep_ss_01,Rohan Mehra,div_net_infra,Networking & Infrastructure,Upsell,High,Contacted,90000.0,2026-10-25 16:12:01.369563
+OPP-4264,OPP-4264,CUST-1088,Bharat Healthcare Systems,rep_ss_01,Rohan Mehra,div_cyber_sec,Cybersecurity,Integrated Solution,Medium,Assigned,1098000.0,2026-10-17 16:12:01.370146
+OPP-4265,OPP-4265,CUST-1089,Vertex Enterprises,rep_cdc_01,Amitabh Sen,div_cyber_sec,Cybersecurity,Upsell,High,Detected,540000.0,2026-11-06 16:12:01.453943
+OPP-4266,OPP-4266,CUST-1089,Vertex Enterprises,rep_cdc_01,Amitabh Sen,div_cyber_sec,Cybersecurity,Upsell,High,Contacted,220000.0,2026-11-18 16:12:01.454949
+OPP-4267,OPP-4267,CUST-1089,Vertex Enterprises,rep_cdc_01,Amitabh Sen,div_cyber_sec,Cybersecurity,Integrated Solution,High,Contacted,1098000.0,2026-11-02 16:12:01.454949
+OPP-4268,OPP-4268,CUST-1090,Crestview Biotech Corp,rep_uc_01,Sanjay Verma,div_net_infra,Networking & Infrastructure,Upsell,High,Contacted,38000.0,2026-10-10 16:12:01.576316
+OPP-4269,OPP-4269,CUST-1090,Crestview Biotech Corp,rep_uc_01,Sanjay Verma,div_net_infra,Networking & Infrastructure,Upsell,High,Assigned,180000.0,2026-11-20 16:12:01.576857
+OPP-4270,OPP-4270,CUST-1090,Crestview Biotech Corp,rep_uc_01,Sanjay Verma,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Contacted,2421000.0,2026-11-18 16:12:01.576857
+OPP-4271,OPP-4271,CUST-1091,Apex Networks,rep_ec_02,Pooja Hegde,div_ent_comp,Enterprise Computing,Upsell,High,Accepted,220000.0,2026-11-06 16:12:01.674874
+OPP-4272,OPP-4272,CUST-1091,Apex Networks,rep_ec_02,Pooja Hegde,div_net_infra,Networking & Infrastructure,Cross-sell,Medium,Won,180000.0,2026-10-01 16:12:01.676385
+OPP-4273,OPP-4273,CUST-1091,Apex Networks,rep_ec_02,Pooja Hegde,div_cyber_sec,Cybersecurity,Integrated Solution,High,Accepted,1098000.0,2026-11-07 16:12:01.677393
+OPP-4274,OPP-4274,CUST-1092,Apex Consulting Group,rep_ni_01,Rahul Deshmukh,div_ent_comp,Enterprise Computing,Upsell,High,Contacted,1260000.0,2026-11-17 16:12:01.769401
+OPP-4275,OPP-4275,CUST-1092,Apex Consulting Group,rep_ni_01,Rahul Deshmukh,div_cloud_dc,Cloud & Data Centre,Upsell,High,Detected,620000.0,2026-10-29 16:12:01.770415
+OPP-4276,OPP-4276,CUST-1092,Apex Consulting Group,rep_ni_01,Rahul Deshmukh,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1098000.0,2026-10-22 16:12:01.770415
+OPP-4277,OPP-4277,CUST-1093,Paramount Financial Services,rep_ni_01,Rahul Deshmukh,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Accepted,1860000.0,2026-10-17 16:12:01.905344
+OPP-4278,OPP-4278,CUST-1093,Paramount Financial Services,rep_ni_01,Rahul Deshmukh,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Proposal Sent,780000.0,2026-10-14 16:12:01.906854
+OPP-4279,OPP-4279,CUST-1093,Paramount Financial Services,rep_ni_01,Rahul Deshmukh,div_unif_comm,Unified Communications,Integrated Solution,High,Accepted,423000.0,2026-11-04 16:12:01.907871
+OPP-4280,OPP-4280,CUST-1094,OmniSys Engineering Corp,rep_cs_01,Arjun Singhania,div_ent_comp,Enterprise Computing,Upsell,High,Contacted,5800000.0,2026-11-20 16:12:02.035552
+OPP-4281,OPP-4281,CUST-1094,OmniSys Engineering Corp,rep_cs_01,Arjun Singhania,div_cyber_sec,Cybersecurity,Cross-sell,High,Assigned,180000.0,2026-11-06 16:12:02.035552
+OPP-4282,OPP-4282,CUST-1094,OmniSys Engineering Corp,rep_cs_01,Arjun Singhania,div_net_infra,Networking & Infrastructure,Integrated Solution,High,Detected,504000.0,2026-10-18 16:12:02.035552
+OPP-4283,OPP-4283,CUST-1095,Apex Digital Labs,rep_cs_01,Arjun Singhania,div_cyber_sec,Cybersecurity,Upsell,High,Assigned,110000.0,2026-11-05 16:12:02.150785
+OPP-4284,OPP-4284,CUST-1095,Apex Digital Labs,rep_cs_01,Arjun Singhania,div_cyber_sec,Cybersecurity,Upsell,High,Detected,440000.0,2026-11-02 16:12:02.151791
+OPP-4285,OPP-4285,CUST-1095,Apex Digital Labs,rep_cs_01,Arjun Singhania,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Detected,2421000.0,2026-11-04 16:12:02.151791
+OPP-4286,OPP-4286,CUST-1096,Aegis Enterprises,rep_cdc_01,Amitabh Sen,div_net_infra,Networking & Infrastructure,Cross-sell,High,Accepted,1900000.0,2026-11-04 16:12:02.252285
+OPP-4287,OPP-4287,CUST-1096,Aegis Enterprises,rep_cdc_01,Amitabh Sen,div_net_infra,Networking & Infrastructure,Cross-sell,High,Detected,45000.0,2026-11-17 16:12:02.253284
+OPP-4288,OPP-4288,CUST-1096,Aegis Enterprises,rep_cdc_01,Amitabh Sen,div_cyber_sec,Cybersecurity,Integrated Solution,High,Accepted,1098000.0,2026-10-30 16:12:02.254291
+OPP-4289,OPP-4289,CUST-1097,Starlight Systems Limited,rep_ss_02,Divya Nair,div_unif_comm,Unified Communications,Upsell,High,Detected,1050000.0,2026-11-25 16:12:02.371839
+OPP-4290,OPP-4290,CUST-1097,Starlight Systems Limited,rep_ss_02,Divya Nair,div_unif_comm,Unified Communications,Upsell,High,Contacted,495000.0,2026-11-13 16:12:02.372840
+OPP-4291,OPP-4291,CUST-1097,Starlight Systems Limited,rep_ss_02,Divya Nair,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Assigned,2421000.0,2026-11-04 16:12:02.372840
+OPP-4292,OPP-4292,CUST-1098,Prism Capital Advisors,rep_ni_02,Kavita Rao,div_cyber_sec,Cybersecurity,Upsell,High,Assigned,540000.0,2026-10-23 16:12:02.458951
+OPP-4293,OPP-4293,CUST-1098,Prism Capital Advisors,rep_ni_02,Kavita Rao,div_cyber_sec,Cybersecurity,Upsell,High,Detected,1520000.0,2026-10-26 16:12:02.459949
+OPP-4294,OPP-4294,CUST-1098,Prism Capital Advisors,rep_ni_02,Kavita Rao,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Proposal Sent,2421000.0,2026-10-30 16:12:02.459949
+OPP-4295,OPP-4295,CUST-1099,Aegis Global Infotech,rep_ni_02,Kavita Rao,div_net_infra,Networking & Infrastructure,Upsell,High,Proposal Sent,3800000.0,2026-11-18 16:12:02.541841
+OPP-4296,OPP-4296,CUST-1099,Aegis Global Infotech,rep_ni_02,Kavita Rao,div_net_infra,Networking & Infrastructure,Upsell,High,Won,114000.0,2026-11-18 16:12:02.541841
+OPP-4297,OPP-4297,CUST-1099,Aegis Global Infotech,rep_ni_02,Kavita Rao,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1098000.0,2026-10-25 16:12:02.542847
+OPP-4298,OPP-4298,CUST-1100,Vanguard Global Infotech #100,rep_ss_02,Divya Nair,div_net_infra,Networking & Infrastructure,Upsell,High,Negotiation,950000.0,2026-11-09 16:12:02.675731
+OPP-4299,OPP-4299,CUST-1100,Vanguard Global Infotech #100,rep_ss_02,Divya Nair,div_net_infra,Networking & Infrastructure,Upsell,High,Accepted,125000.0,2026-11-22 16:12:02.676256
+OPP-4300,OPP-4300,CUST-1100,Vanguard Global Infotech #100,rep_ss_02,Divya Nair,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Detected,2421000.0,2026-10-17 16:12:02.676256
+OPP-4301,OPP-4301,CUST-1101,Sterling Solutions Pvt Ltd #101,rep_ni_02,Kavita Rao,div_cloud_dc,Cloud & Data Centre,Upsell,High,Accepted,960000.0,2026-10-12 16:12:02.790449
+OPP-4302,OPP-4302,CUST-1101,Sterling Solutions Pvt Ltd #101,rep_ni_02,Kavita Rao,div_cloud_dc,Cloud & Data Centre,Upsell,High,Contacted,1040000.0,2026-10-31 16:12:02.791462
+OPP-4303,OPP-4303,CUST-1101,Sterling Solutions Pvt Ltd #101,rep_ni_02,Kavita Rao,div_cyber_sec,Cybersecurity,Integrated Solution,Medium,Accepted,1098000.0,2026-10-25 16:12:02.791462
+OPP-4304,OPP-4304,CUST-1102,Bharat Engineering Corp,rep_uc_02,Ananya Pillai,div_net_infra,Networking & Infrastructure,Upsell,High,Detected,720000.0,2026-10-20 16:12:02.855432
+OPP-4305,OPP-4305,CUST-1102,Bharat Engineering Corp,rep_uc_02,Ananya Pillai,div_unif_comm,Unified Communications,Upsell,High,Accepted,74000.0,2026-11-16 16:12:02.855432
+OPP-4306,OPP-4306,CUST-1102,Bharat Engineering Corp,rep_uc_02,Ananya Pillai,div_cyber_sec,Cybersecurity,Integrated Solution,High,Contacted,1026000.0,2026-11-23 16:12:02.856332
+OPP-4307,OPP-4307,CUST-1103,Vertex Logistics Ltd,rep_cdc_01,Amitabh Sen,div_unif_comm,Unified Communications,Cross-sell,High,Proposal Sent,350000.0,2026-11-09 16:12:02.931000
+OPP-4308,OPP-4308,CUST-1103,Vertex Logistics Ltd,rep_cdc_01,Amitabh Sen,div_net_infra,Networking & Infrastructure,Upsell,High,Detected,76000.0,2026-10-06 16:12:02.932000
+OPP-4309,OPP-4309,CUST-1103,Vertex Logistics Ltd,rep_cdc_01,Amitabh Sen,div_cyber_sec,Cybersecurity,Integrated Solution,High,Contacted,1098000.0,2026-11-01 16:12:02.932000
+OPP-4310,OPP-4310,CUST-1104,Zenith Financial Services,rep_uc_02,Ananya Pillai,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Assigned,1560000.0,2026-11-10 16:12:03.032779
+OPP-4311,OPP-4311,CUST-1104,Zenith Financial Services,rep_uc_02,Ananya Pillai,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Assigned,1240000.0,2026-10-17 16:12:03.032779
+OPP-4312,OPP-4312,CUST-1104,Zenith Financial Services,rep_uc_02,Ananya Pillai,div_cyber_sec,Cybersecurity,Integrated Solution,Medium,Accepted,1098000.0,2026-11-09 16:12:03.033764
+OPP-4313,OPP-4313,CUST-1105,Starlight Solutions Pvt Ltd,rep_cs_02,Sneha Iyer,div_ent_comp,Enterprise Computing,Cross-sell,High,Detected,780000.0,2026-10-05 16:12:03.203769
+OPP-4314,OPP-4314,CUST-1105,Starlight Solutions Pvt Ltd,rep_cs_02,Sneha Iyer,div_cyber_sec,Cybersecurity,Cross-sell,High,Accepted,180000.0,2026-10-06 16:12:03.203769
+OPP-4315,OPP-4315,CUST-1105,Starlight Solutions Pvt Ltd,rep_cs_02,Sneha Iyer,div_unif_comm,Unified Communications,Integrated Solution,High,Accepted,423000.0,2026-11-04 16:12:03.204774
+OPP-4316,OPP-4316,CUST-1106,Vanguard Engineering Corp,rep_uc_02,Ananya Pillai,div_ent_comp,Enterprise Computing,Cross-sell,High,Assigned,55000.0,2026-10-12 16:12:03.275389
+OPP-4317,OPP-4317,CUST-1106,Vanguard Engineering Corp,rep_uc_02,Ananya Pillai,div_ent_comp,Enterprise Computing,Cross-sell,High,Detected,620000.0,2026-10-04 16:12:03.276385
+OPP-4318,OPP-4318,CUST-1106,Vanguard Engineering Corp,rep_uc_02,Ananya Pillai,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1098000.0,2026-11-05 16:12:03.276893
+OPP-4319,OPP-4319,CUST-1107,Crestview Solutions Pvt Ltd,rep_cs_02,Sneha Iyer,div_soft_serv,Software & Services,Cross-sell,High,Won,1140000.0,2026-10-19 16:12:03.387477
+OPP-4320,OPP-4320,CUST-1107,Crestview Solutions Pvt Ltd,rep_cs_02,Sneha Iyer,div_soft_serv,Software & Services,Cross-sell,High,Assigned,640000.0,2026-11-18 16:12:03.388476
+OPP-4321,OPP-4321,CUST-1107,Crestview Solutions Pvt Ltd,rep_cs_02,Sneha Iyer,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Proposal Sent,2421000.0,2026-10-30 16:12:03.388476
+OPP-4322,OPP-4322,CUST-1108,Kalyani Digital Labs,rep_uc_01,Sanjay Verma,div_net_infra,Networking & Infrastructure,Upsell,High,Won,480000.0,2026-11-05 16:12:03.493343
+OPP-4323,OPP-4323,CUST-1108,Kalyani Digital Labs,rep_uc_01,Sanjay Verma,div_net_infra,Networking & Infrastructure,Upsell,High,Contacted,950000.0,2026-10-24 16:12:03.494326
+OPP-4324,OPP-4324,CUST-1108,Kalyani Digital Labs,rep_uc_01,Sanjay Verma,div_cyber_sec,Cybersecurity,Integrated Solution,High,Proposal Sent,1098000.0,2026-11-20 16:12:03.494326
+OPP-4325,OPP-4325,CUST-1109,Sterling Logistics Ltd,rep_cdc_01,Amitabh Sen,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Accepted,1040000.0,2026-11-15 16:12:03.577558
+OPP-4326,OPP-4326,CUST-1109,Sterling Logistics Ltd,rep_cdc_01,Amitabh Sen,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Contacted,2480000.0,2026-10-24 16:12:03.577558
+OPP-4327,OPP-4327,CUST-1109,Sterling Logistics Ltd,rep_cdc_01,Amitabh Sen,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Accepted,2421000.0,2026-11-20 16:12:03.577558
+OPP-4328,OPP-4328,CUST-1110,Horizon Networks,rep_cdc_01,Amitabh Sen,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Negotiation,2480000.0,2026-10-03 16:12:03.680426
+OPP-4329,OPP-4329,CUST-1110,Horizon Networks,rep_cdc_01,Amitabh Sen,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Accepted,1040000.0,2026-11-09 16:12:03.681415
+OPP-4330,OPP-4330,CUST-1110,Horizon Networks,rep_cdc_01,Amitabh Sen,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Assigned,2421000.0,2026-10-25 16:12:03.681415
+OPP-4331,OPP-4331,CUST-1111,Tata Logistics Ltd,rep_ni_02,Kavita Rao,div_ent_comp,Enterprise Computing,Cross-sell,High,Contacted,840000.0,2026-11-23 16:12:03.784094
+OPP-4332,OPP-4332,CUST-1111,Tata Logistics Ltd,rep_ni_02,Kavita Rao,div_ent_comp,Enterprise Computing,Cross-sell,High,Contacted,4350000.0,2026-10-21 16:12:03.784094
+OPP-4333,OPP-4333,CUST-1111,Tata Logistics Ltd,rep_ni_02,Kavita Rao,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1098000.0,2026-10-31 16:12:03.784094
+OPP-4334,OPP-4334,CUST-1112,Tata Global Infotech,rep_uc_01,Sanjay Verma,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Contacted,1560000.0,2026-10-01 16:12:03.904995
+OPP-4335,OPP-4335,CUST-1112,Tata Global Infotech,rep_uc_01,Sanjay Verma,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Accepted,480000.0,2026-11-17 16:12:03.906511
+OPP-4336,OPP-4336,CUST-1112,Tata Global Infotech,rep_uc_01,Sanjay Verma,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Contacted,2421000.0,2026-11-15 16:12:03.906511
+OPP-4337,OPP-4337,CUST-1113,Prism Biotech Corp #113,rep_uc_02,Ananya Pillai,div_ent_comp,Enterprise Computing,Cross-sell,High,Assigned,165000.0,2026-11-21 16:12:04.036481
+OPP-4338,OPP-4338,CUST-1113,Prism Biotech Corp #113,rep_uc_02,Ananya Pillai,div_ent_comp,Enterprise Computing,Cross-sell,High,Accepted,930000.0,2026-11-09 16:12:04.036481
+OPP-4339,OPP-4339,CUST-1113,Prism Biotech Corp #113,rep_uc_02,Ananya Pillai,div_cyber_sec,Cybersecurity,Integrated Solution,Medium,Assigned,1098000.0,2026-11-01 16:12:04.038511
+OPP-4340,OPP-4340,CUST-1114,Sovereign Systems Limited,rep_cs_01,Arjun Singhania,div_ent_comp,Enterprise Computing,Upsell,High,Detected,840000.0,2026-11-06 16:12:04.160968
+OPP-4341,OPP-4341,CUST-1114,Sovereign Systems Limited,rep_cs_01,Arjun Singhania,div_net_infra,Networking & Infrastructure,Cross-sell,Medium,Detected,180000.0,2026-10-22 16:12:04.160968
+OPP-4342,OPP-4342,CUST-1114,Sovereign Systems Limited,rep_cs_01,Arjun Singhania,div_cyber_sec,Cybersecurity,Integrated Solution,High,Detected,1098000.0,2026-11-27 16:12:04.163485
+OPP-4343,OPP-4343,CUST-1115,AlphaCore Consulting Group,rep_cs_02,Sneha Iyer,div_net_infra,Networking & Infrastructure,Upsell,High,Detected,950000.0,2026-11-21 16:12:04.291806
+OPP-4344,OPP-4344,CUST-1115,AlphaCore Consulting Group,rep_cs_02,Sneha Iyer,div_net_infra,Networking & Infrastructure,Upsell,High,Detected,180000.0,2026-10-30 16:12:04.291806
+OPP-4345,OPP-4345,CUST-1115,AlphaCore Consulting Group,rep_cs_02,Sneha Iyer,div_cyber_sec,Cybersecurity,Integrated Solution,High,Contacted,1098000.0,2026-10-19 16:12:04.291806
+OPP-4346,OPP-4346,CUST-1116,Bharat Logistics Ltd,rep_ss_01,Rohan Mehra,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Contacted,620000.0,2026-11-08 16:12:04.369588
+OPP-4347,OPP-4347,CUST-1116,Bharat Logistics Ltd,rep_ss_01,Rohan Mehra,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Assigned,260000.0,2026-11-17 16:12:04.369588
+OPP-4348,OPP-4348,CUST-1116,Bharat Logistics Ltd,rep_ss_01,Rohan Mehra,div_cyber_sec,Cybersecurity,Integrated Solution,High,Detected,1098000.0,2026-10-19 16:12:04.369588
+OPP-4349,OPP-4349,CUST-1117,Vanguard Logistics Ltd,rep_cdc_02,Neha Joshi,div_ent_comp,Enterprise Computing,Cross-sell,High,Detected,1680000.0,2026-10-15 16:12:04.484118
+OPP-4350,OPP-4350,CUST-1117,Vanguard Logistics Ltd,rep_cdc_02,Neha Joshi,div_cyber_sec,Cybersecurity,Upsell,High,Detected,1520000.0,2026-10-26 16:12:04.485118
+OPP-4351,OPP-4351,CUST-1117,Vanguard Logistics Ltd,rep_cdc_02,Neha Joshi,div_unif_comm,Unified Communications,Integrated Solution,High,Assigned,423000.0,2026-11-12 16:12:04.485118
+OPP-4352,OPP-4352,CUST-1118,InfoSpectra Systems Limited,rep_uc_01,Sanjay Verma,div_ent_comp,Enterprise Computing,Upsell,High,Contacted,4350000.0,2026-10-26 16:12:04.571770
+OPP-4353,OPP-4353,CUST-1118,InfoSpectra Systems Limited,rep_uc_01,Sanjay Verma,div_cyber_sec,Cybersecurity,Cross-sell,High,Contacted,180000.0,2026-11-01 16:12:04.572799
+OPP-4354,OPP-4354,CUST-1118,InfoSpectra Systems Limited,rep_uc_01,Sanjay Verma,div_cyber_sec,Cybersecurity,Integrated Solution,High,Accepted,1026000.0,2026-10-17 16:12:04.573774
+OPP-4355,OPP-4355,CUST-1119,Horizon Digital Labs,rep_ni_01,Rahul Deshmukh,div_cyber_sec,Cybersecurity,Upsell,High,Detected,360000.0,2026-10-30 16:12:04.656258
+OPP-4356,OPP-4356,CUST-1119,Horizon Digital Labs,rep_ni_01,Rahul Deshmukh,div_cyber_sec,Cybersecurity,Upsell,High,Detected,1140000.0,2026-10-27 16:12:04.657292
+OPP-4357,OPP-4357,CUST-1119,Horizon Digital Labs,rep_ni_01,Rahul Deshmukh,div_cyber_sec,Cybersecurity,Integrated Solution,Medium,Detected,1098000.0,2026-10-25 16:12:04.657292
+OPP-4358,OPP-4358,CUST-1120,Tata Digital Labs,rep_ss_01,Rohan Mehra,div_cyber_sec,Cybersecurity,Cross-sell,High,Assigned,360000.0,2026-11-08 16:12:04.759440
+OPP-4359,OPP-4359,CUST-1120,Tata Digital Labs,rep_ss_01,Rohan Mehra,div_cyber_sec,Cybersecurity,Cross-sell,High,Assigned,220000.0,2026-11-23 16:12:04.761450
+OPP-4360,OPP-4360,CUST-1120,Tata Digital Labs,rep_ss_01,Rohan Mehra,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Accepted,2421000.0,2026-11-06 16:12:04.761450
+OPP-4361,OPP-4361,CUST-1121,AlphaCore Consulting Group #121,rep_ec_02,Pooja Hegde,div_soft_serv,Software & Services,Cross-sell,High,Won,660000.0,2026-11-03 16:12:04.880391
+OPP-4362,OPP-4362,CUST-1121,AlphaCore Consulting Group #121,rep_ec_02,Pooja Hegde,div_soft_serv,Software & Services,Cross-sell,High,Detected,380000.0,2026-10-01 16:12:04.880391
+OPP-4363,OPP-4363,CUST-1121,AlphaCore Consulting Group #121,rep_ec_02,Pooja Hegde,div_unif_comm,Unified Communications,Integrated Solution,High,Contacted,423000.0,2026-10-25 16:12:04.880391
+OPP-4364,OPP-4364,CUST-1122,AlphaCore Enterprises,rep_cdc_01,Amitabh Sen,div_net_infra,Networking & Infrastructure,Upsell,High,Contacted,180000.0,2026-11-16 16:12:04.951803
+OPP-4365,OPP-4365,CUST-1122,AlphaCore Enterprises,rep_cdc_01,Amitabh Sen,div_net_infra,Networking & Infrastructure,Upsell,High,Accepted,152000.0,2026-11-18 16:12:04.951803
+OPP-4366,OPP-4366,CUST-1122,AlphaCore Enterprises,rep_cdc_01,Amitabh Sen,div_cyber_sec,Cybersecurity,Integrated Solution,High,Accepted,1098000.0,2026-11-10 16:12:04.951803
+OPP-4367,OPP-4367,CUST-1123,Prism Enterprises #123,rep_ni_02,Kavita Rao,div_cyber_sec,Cybersecurity,Cross-sell,High,Contacted,720000.0,2026-10-24 16:12:05.033189
+OPP-4368,OPP-4368,CUST-1123,Prism Enterprises #123,rep_ni_02,Kavita Rao,div_cyber_sec,Cybersecurity,Cross-sell,High,Contacted,110000.0,2026-10-25 16:12:05.033189
+OPP-4369,OPP-4369,CUST-1123,Prism Enterprises #123,rep_ni_02,Kavita Rao,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Accepted,2421000.0,2026-11-12 16:12:05.034110
+OPP-4370,OPP-4370,CUST-1124,OmniSys Global Infotech,rep_ss_01,Rohan Mehra,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Detected,2480000.0,2026-11-19 16:12:05.134047
+OPP-4371,OPP-4371,CUST-1124,OmniSys Global Infotech,rep_ss_01,Rohan Mehra,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Accepted,1040000.0,2026-10-02 16:12:05.134047
+OPP-4372,OPP-4372,CUST-1124,OmniSys Global Infotech,rep_ss_01,Rohan Mehra,div_cloud_dc,Cloud & Data Centre,Integrated Solution,Medium,Detected,2421000.0,2026-11-12 16:12:05.135053
+OPP-4373,OPP-4373,CUST-1125,Horizon Biotech Corp,rep_ni_02,Kavita Rao,div_net_infra,Networking & Infrastructure,Cross-sell,High,Assigned,3800000.0,2026-10-15 16:12:05.239711
+OPP-4374,OPP-4374,CUST-1125,Horizon Biotech Corp,rep_ni_02,Kavita Rao,div_net_infra,Networking & Infrastructure,Cross-sell,High,Assigned,152000.0,2026-11-01 16:12:05.240613
+OPP-4375,OPP-4375,CUST-1125,Horizon Biotech Corp,rep_ni_02,Kavita Rao,div_cyber_sec,Cybersecurity,Integrated Solution,High,Detected,1098000.0,2026-11-27 16:12:05.241662
+OPP-4376,OPP-4376,CUST-1126,InfoSpectra Global Infotech,rep_cdc_01,Amitabh Sen,div_ent_comp,Enterprise Computing,Upsell,High,Proposal Sent,55000.0,2026-10-06 16:12:05.334732
+OPP-4377,OPP-4377,CUST-1126,InfoSpectra Global Infotech,rep_cdc_01,Amitabh Sen,div_net_infra,Networking & Infrastructure,Upsell,High,Contacted,135000.0,2026-11-10 16:12:05.334732
+OPP-4378,OPP-4378,CUST-1126,InfoSpectra Global Infotech,rep_cdc_01,Amitabh Sen,div_cyber_sec,Cybersecurity,Integrated Solution,Medium,Assigned,1098000.0,2026-11-01 16:12:05.337347
+OPP-4379,OPP-4379,CUST-1127,Starlight Systems Limited #127,rep_uc_02,Ananya Pillai,div_ent_comp,Enterprise Computing,Cross-sell,High,Won,840000.0,2026-11-24 16:12:05.457243
+OPP-4380,OPP-4380,CUST-1127,Starlight Systems Limited #127,rep_uc_02,Ananya Pillai,div_ent_comp,Enterprise Computing,Cross-sell,High,Detected,1450000.0,2026-11-02 16:12:05.458251
+OPP-4381,OPP-4381,CUST-1127,Starlight Systems Limited #127,rep_uc_02,Ananya Pillai,div_cyber_sec,Cybersecurity,Integrated Solution,High,Contacted,1098000.0,2026-11-22 16:12:05.458251
+OPP-4382,OPP-4382,CUST-1128,Bharat Solutions Pvt Ltd,rep_cdc_01,Amitabh Sen,div_net_infra,Networking & Infrastructure,Cross-sell,High,Proposal Sent,180000.0,2026-11-21 16:12:05.574592
+OPP-4383,OPP-4383,CUST-1128,Bharat Solutions Pvt Ltd,rep_cdc_01,Amitabh Sen,div_net_infra,Networking & Infrastructure,Cross-sell,High,Detected,720000.0,2026-10-05 16:12:05.574592
+OPP-4384,OPP-4384,CUST-1128,Bharat Solutions Pvt Ltd,rep_cdc_01,Amitabh Sen,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1098000.0,2026-11-21 16:12:05.575600
+OPP-4385,OPP-4385,CUST-1129,CyberShield Capital Advisors,rep_uc_01,Sanjay Verma,div_cyber_sec,Cybersecurity,Upsell,High,Accepted,440000.0,2026-11-19 16:12:05.678343
+OPP-4386,OPP-4386,CUST-1129,CyberShield Capital Advisors,rep_uc_01,Sanjay Verma,div_cyber_sec,Cybersecurity,Upsell,High,Assigned,220000.0,2026-10-07 16:12:05.679342
+OPP-4387,OPP-4387,CUST-1129,CyberShield Capital Advisors,rep_uc_01,Sanjay Verma,div_unif_comm,Unified Communications,Integrated Solution,High,Detected,423000.0,2026-11-17 16:12:05.679342
+OPP-4388,OPP-4388,CUST-1130,OmniSys Technologies,rep_cs_01,Arjun Singhania,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Assigned,1560000.0,2026-11-14 16:12:05.812168
+OPP-4389,OPP-4389,CUST-1130,OmniSys Technologies,rep_cs_01,Arjun Singhania,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Detected,1860000.0,2026-10-18 16:12:05.813179
+OPP-4390,OPP-4390,CUST-1130,OmniSys Technologies,rep_cs_01,Arjun Singhania,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1098000.0,2026-10-23 16:12:05.813179
+OPP-4391,OPP-4391,CUST-1131,Aegis Global Infotech #131,rep_uc_01,Sanjay Verma,div_net_infra,Networking & Infrastructure,Upsell,High,Detected,135000.0,2026-11-10 16:12:05.920914
+OPP-4392,OPP-4392,CUST-1131,Aegis Global Infotech #131,rep_uc_01,Sanjay Verma,div_net_infra,Networking & Infrastructure,Upsell,High,Contacted,480000.0,2026-10-13 16:12:05.920914
+OPP-4393,OPP-4393,CUST-1131,Aegis Global Infotech #131,rep_uc_01,Sanjay Verma,div_cyber_sec,Cybersecurity,Integrated Solution,High,Detected,1098000.0,2026-11-10 16:12:05.921918
+OPP-4394,OPP-4394,CUST-1132,Metropolis Industries Ltd,rep_ni_01,Rahul Deshmukh,div_cyber_sec,Cybersecurity,Cross-sell,High,Assigned,180000.0,2026-11-06 16:12:06.001439
+OPP-4395,OPP-4395,CUST-1132,Metropolis Industries Ltd,rep_ni_01,Rahul Deshmukh,div_cyber_sec,Cybersecurity,Cross-sell,High,Proposal Sent,440000.0,2026-11-02 16:12:06.001439
+OPP-4396,OPP-4396,CUST-1132,Metropolis Industries Ltd,rep_ni_01,Rahul Deshmukh,div_unif_comm,Unified Communications,Integrated Solution,High,Detected,423000.0,2026-11-26 16:12:06.002335
+OPP-4397,OPP-4397,CUST-1133,Vertex Enterprises #133,rep_ec_02,Pooja Hegde,div_cyber_sec,Cybersecurity,Cross-sell,High,Contacted,360000.0,2026-10-03 16:12:06.098260
+OPP-4398,OPP-4398,CUST-1133,Vertex Enterprises #133,rep_ec_02,Pooja Hegde,div_cyber_sec,Cybersecurity,Cross-sell,High,Proposal Sent,330000.0,2026-11-19 16:12:06.098260
+OPP-4399,OPP-4399,CUST-1133,Vertex Enterprises #133,rep_ec_02,Pooja Hegde,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Detected,2421000.0,2026-11-16 16:12:06.099250
+OPP-4400,OPP-4400,CUST-1134,Starlight Consulting Group,rep_cdc_02,Neha Joshi,div_net_infra,Networking & Infrastructure,Cross-sell,High,Won,3800000.0,2026-11-18 16:12:06.212027
+OPP-4401,OPP-4401,CUST-1134,Starlight Consulting Group,rep_cdc_02,Neha Joshi,div_net_infra,Networking & Infrastructure,Cross-sell,Medium,Accepted,90000.0,2026-11-22 16:12:06.213044
+OPP-4402,OPP-4402,CUST-1134,Starlight Consulting Group,rep_cdc_02,Neha Joshi,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1098000.0,2026-11-04 16:12:06.213044
+OPP-4403,OPP-4403,CUST-1135,Aegis Capital Advisors,rep_cs_01,Arjun Singhania,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Contacted,1860000.0,2026-11-18 16:12:06.309398
+OPP-4404,OPP-4404,CUST-1135,Aegis Capital Advisors,rep_cs_01,Arjun Singhania,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Accepted,520000.0,2026-11-19 16:12:06.310460
+OPP-4405,OPP-4405,CUST-1135,Aegis Capital Advisors,rep_cs_01,Arjun Singhania,div_cyber_sec,Cybersecurity,Integrated Solution,High,Accepted,1026000.0,2026-11-09 16:12:06.310460
+OPP-4406,OPP-4406,CUST-1136,Prism Capital Advisors #136,rep_cs_02,Sneha Iyer,div_ent_comp,Enterprise Computing,Cross-sell,High,Assigned,1260000.0,2026-11-22 16:12:06.414886
+OPP-4407,OPP-4407,CUST-1136,Prism Capital Advisors #136,rep_cs_02,Sneha Iyer,div_ent_comp,Enterprise Computing,Cross-sell,High,Assigned,5800000.0,2026-10-20 16:12:06.414886
+OPP-4408,OPP-4408,CUST-1136,Prism Capital Advisors #136,rep_cs_02,Sneha Iyer,div_cyber_sec,Cybersecurity,Integrated Solution,High,Detected,1098000.0,2026-11-07 16:12:06.414886
+OPP-4409,OPP-4409,CUST-1137,Zenith Consulting Group,rep_uc_02,Ananya Pillai,div_cyber_sec,Cybersecurity,Cross-sell,High,Detected,380000.0,2026-11-23 16:12:06.524484
+OPP-4410,OPP-4410,CUST-1137,Zenith Consulting Group,rep_uc_02,Ananya Pillai,div_cyber_sec,Cybersecurity,Cross-sell,High,Detected,540000.0,2026-11-12 16:12:06.524484
+OPP-4411,OPP-4411,CUST-1137,Zenith Consulting Group,rep_uc_02,Ananya Pillai,div_cyber_sec,Cybersecurity,Integrated Solution,High,Detected,1098000.0,2026-11-14 16:12:06.525483
+OPP-4412,OPP-4412,CUST-1138,BlueStar Consulting Group,rep_ec_01,Vikram Malhotra,div_ent_comp,Enterprise Computing,Cross-sell,High,Proposal Sent,165000.0,2026-10-30 16:12:06.608466
+OPP-4413,OPP-4413,CUST-1138,BlueStar Consulting Group,rep_ec_01,Vikram Malhotra,div_ent_comp,Enterprise Computing,Cross-sell,High,Detected,1240000.0,2026-10-24 16:12:06.608466
+OPP-4414,OPP-4414,CUST-1138,BlueStar Consulting Group,rep_ec_01,Vikram Malhotra,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Contacted,2421000.0,2026-11-19 16:12:06.609573
+OPP-4415,OPP-4415,CUST-1139,Tata Global Infotech #139,rep_ec_02,Pooja Hegde,div_soft_serv,Software & Services,Upsell,High,Detected,1520000.0,2026-10-17 16:12:06.679162
+OPP-4416,OPP-4416,CUST-1139,Tata Global Infotech #139,rep_ec_02,Pooja Hegde,div_ent_comp,Enterprise Computing,Cross-sell,High,Detected,110000.0,2026-11-08 16:12:06.679162
+OPP-4417,OPP-4417,CUST-1139,Tata Global Infotech #139,rep_ec_02,Pooja Hegde,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Assigned,2421000.0,2026-11-11 16:12:06.679162
+OPP-4418,OPP-4418,CUST-1140,AlphaCore Enterprises #140,rep_uc_02,Ananya Pillai,div_ent_comp,Enterprise Computing,Cross-sell,Medium,Assigned,165000.0,2026-10-13 16:12:06.756294
+OPP-4419,OPP-4419,CUST-1140,AlphaCore Enterprises #140,rep_uc_02,Ananya Pillai,div_unif_comm,Unified Communications,Cross-sell,Medium,Negotiation,700000.0,2026-11-18 16:12:06.756294
+OPP-4420,OPP-4420,CUST-1140,AlphaCore Enterprises #140,rep_uc_02,Ananya Pillai,div_cyber_sec,Cybersecurity,Integrated Solution,High,Accepted,1098000.0,2026-11-07 16:12:06.757320
+OPP-4421,OPP-4421,CUST-1141,Synergy Networks,rep_uc_01,Sanjay Verma,div_cyber_sec,Cybersecurity,Upsell,High,Proposal Sent,180000.0,2026-11-21 16:12:06.831946
+OPP-4422,OPP-4422,CUST-1141,Synergy Networks,rep_uc_01,Sanjay Verma,div_cyber_sec,Cybersecurity,Upsell,High,Negotiation,560000.0,2026-11-11 16:12:06.831946
+OPP-4423,OPP-4423,CUST-1141,Synergy Networks,rep_uc_01,Sanjay Verma,div_unif_comm,Unified Communications,Integrated Solution,Medium,Contacted,423000.0,2026-11-06 16:12:06.831946
+OPP-4424,OPP-4424,CUST-1142,Reliance Digital Labs #142,rep_cdc_01,Amitabh Sen,div_ent_comp,Enterprise Computing,Upsell,High,Contacted,930000.0,2026-11-03 16:12:06.931565
+OPP-4425,OPP-4425,CUST-1142,Reliance Digital Labs #142,rep_cdc_01,Amitabh Sen,div_ent_comp,Enterprise Computing,Upsell,High,Assigned,170000.0,2026-10-04 16:12:06.931565
+OPP-4426,OPP-4426,CUST-1142,Reliance Digital Labs #142,rep_cdc_01,Amitabh Sen,div_cyber_sec,Cybersecurity,Integrated Solution,High,Accepted,1098000.0,2026-11-23 16:12:06.931565
+OPP-4427,OPP-4427,CUST-1143,Crestview Software Solutions,rep_cs_01,Arjun Singhania,div_net_infra,Networking & Infrastructure,Upsell,High,Accepted,2850000.0,2026-10-04 16:12:07.012145
+OPP-4428,OPP-4428,CUST-1143,Crestview Software Solutions,rep_cs_01,Arjun Singhania,div_net_infra,Networking & Infrastructure,Upsell,High,Assigned,135000.0,2026-10-12 16:12:07.013149
+OPP-4429,OPP-4429,CUST-1143,Crestview Software Solutions,rep_cs_01,Arjun Singhania,div_cyber_sec,Cybersecurity,Integrated Solution,High,Assigned,1098000.0,2026-11-25 16:12:07.013149
+OPP-4430,OPP-4430,CUST-1144,Indus Industries Ltd,rep_ss_01,Rohan Mehra,div_ent_comp,Enterprise Computing,Cross-sell,High,Detected,3120000.0,2026-11-14 16:12:07.094744
+OPP-4431,OPP-4431,CUST-1144,Indus Industries Ltd,rep_ss_01,Rohan Mehra,div_cyber_sec,Cybersecurity,Cross-sell,High,Accepted,360000.0,2026-11-12 16:12:07.096251
+OPP-4432,OPP-4432,CUST-1144,Indus Industries Ltd,rep_ss_01,Rohan Mehra,div_net_infra,Networking & Infrastructure,Integrated Solution,High,Contacted,504000.0,2026-11-13 16:12:07.096251
+OPP-4433,OPP-4433,CUST-1145,BlueStar Enterprises #145,rep_uc_02,Ananya Pillai,div_cyber_sec,Cybersecurity,Cross-sell,High,Detected,540000.0,2026-10-08 16:12:07.205300
+OPP-4434,OPP-4434,CUST-1145,BlueStar Enterprises #145,rep_uc_02,Ananya Pillai,div_cyber_sec,Cybersecurity,Cross-sell,High,Assigned,760000.0,2026-11-05 16:12:07.206299
+OPP-4435,OPP-4435,CUST-1145,BlueStar Enterprises #145,rep_uc_02,Ananya Pillai,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Assigned,2421000.0,2026-10-21 16:12:07.206299
+OPP-4436,OPP-4436,CUST-1146,Quantum Digital Labs,rep_ec_01,Vikram Malhotra,div_ent_comp,Enterprise Computing,Cross-sell,High,Detected,780000.0,2026-10-20 16:12:07.285136
+OPP-4437,OPP-4437,CUST-1146,Quantum Digital Labs,rep_ec_01,Vikram Malhotra,div_cyber_sec,Cybersecurity,Cross-sell,High,Assigned,360000.0,2026-10-19 16:12:07.285136
+OPP-4438,OPP-4438,CUST-1146,Quantum Digital Labs,rep_ec_01,Vikram Malhotra,div_unif_comm,Unified Communications,Integrated Solution,High,Detected,423000.0,2026-11-10 16:12:07.285136
+OPP-4439,OPP-4439,CUST-1147,Metropolis Financial Services #147,rep_cs_02,Sneha Iyer,div_unif_comm,Unified Communications,Upsell,High,Accepted,560000.0,2026-11-01 16:12:07.372546
+OPP-4440,OPP-4440,CUST-1147,Metropolis Financial Services #147,rep_cs_02,Sneha Iyer,div_unif_comm,Unified Communications,Upsell,Medium,Accepted,700000.0,2026-10-31 16:12:07.373541
+OPP-4441,OPP-4441,CUST-1147,Metropolis Financial Services #147,rep_cs_02,Sneha Iyer,div_cloud_dc,Cloud & Data Centre,Integrated Solution,High,Proposal Sent,2421000.0,2026-11-03 16:12:07.373541
+OPP-4442,OPP-4442,CUST-1148,CyberShield Biotech Corp,rep_ni_02,Kavita Rao,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Accepted,1860000.0,2026-10-19 16:12:07.461327
+OPP-4443,OPP-4443,CUST-1148,CyberShield Biotech Corp,rep_ni_02,Kavita Rao,div_cloud_dc,Cloud & Data Centre,Cross-sell,High,Negotiation,260000.0,2026-10-03 16:12:07.462220
+OPP-4444,OPP-4444,CUST-1148,CyberShield Biotech Corp,rep_ni_02,Kavita Rao,div_unif_comm,Unified Communications,Integrated Solution,High,Accepted,423000.0,2026-11-09 16:12:07.462220
+OPP-4445,OPP-4445,CUST-1149,Aegis Networks,rep_cs_01,Arjun Singhania,div_cyber_sec,Cybersecurity,Cross-sell,High,Accepted,720000.0,2026-11-11 16:12:07.538264
+OPP-4446,OPP-4446,CUST-1149,Aegis Networks,rep_cs_01,Arjun Singhania,div_cyber_sec,Cybersecurity,Cross-sell,High,Detected,440000.0,2026-10-04 16:12:07.538264
+OPP-4447,OPP-4447,CUST-1149,Aegis Networks,rep_cs_01,Arjun Singhania,div_cyber_sec,Cybersecurity,Integrated Solution,High,Accepted,1098000.0,2026-11-21 16:12:07.538264
+OPP-4448,OPP-4448,CUST-1150,Indus Global Infotech,rep_ni_02,Kavita Rao,div_cyber_sec,Cybersecurity,Upsell,High,Contacted,330000.0,2026-10-21 16:12:07.605115
+OPP-4449,OPP-4449,CUST-1150,Indus Global Infotech,rep_ni_02,Kavita Rao,div_ent_comp,Enterprise Computing,Cross-sell,High,Contacted,110000.0,2026-10-24 16:12:07.606625
+OPP-4450,OPP-4450,CUST-1150,Indus Global Infotech,rep_ni_02,Kavita Rao,div_cyber_sec,Cybersecurity,Integrated Solution,High,Proposal Sent,1098000.0,2026-10-29 16:12:07.606625
+OPP-4451,OPP-4451,CUST-1020,Indus Financial Services,rep_cs_02,Sneha Iyer,div_cyber_sec,Cybersecurity,Cross-sell,High,Negotiation,450000.0,2026-11-30 16:43:03.473541
+OPP-4452,OPP-4452,CUST-1020,Indus Financial Services,rep_cs_02,Sneha Iyer,div_cyber_sec,Cybersecurity,Cross-sell,High,Negotiation,450000.0,2026-11-30 16:45:44.643325
